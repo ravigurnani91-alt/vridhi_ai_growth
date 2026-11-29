@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T14:36:54Z",
+  "last_updated": "2026-11-29T14:48:00Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
@@ -383,6 +383,131 @@
       "google_tag_manager": "GTM container not detected in homepage or Journal HTML; GA4 is not yet managed through GTM",
       "publication_log": "Previously stale after 22 November; updated in this run",
       "public_deployment": "Homepage, Explore listing and Kathmandu collection verified live; exact first deployment timestamp unavailable"
+    }
+  },
+  "latest_monitoring_check": {
+    "checked_at_utc": "2026-11-29T14:48:00Z",
+    "checked_at_local": "2026-11-29T20:18:00+05:30",
+    "elapsed_since_latest_successful_publication": "16m 43s",
+    "publication_gate": "hold_no_new_article_or_social_campaign_until_48h_after_2026-11-29T20:01:17+05:30",
+    "next_48h_threshold_local": "2026-12-01T20:01:17+05:30",
+    "next_eligible_daily_check_local": "2026-12-02T19:00:00+05:30",
+    "latest_publication": {
+      "title": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions",
+      "canonical_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
+      "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
+      "deployment_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
+      "deployment_workflow_run_id": 46273208323,
+      "status": "article and Journal listing present on approved branch; GitHub Pages deployment succeeded; direct public content verification remains inconclusive"
+    },
+    "latest_deployment_recheck": {
+      "commit": "8c12b3723b4800a9b16afcea305bae4c346d72ff",
+      "workflow_run_id": 46274145516,
+      "workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46274145516",
+      "completed_at_local": "2026-11-29T20:11:22+05:30",
+      "build": "success",
+      "deploy": "success",
+      "scope": "article-index refresh; not a new article commit",
+      "public_route_check": "inconclusive; web reader still returned a pre-update Journal snapshot and could not retrieve the new article route"
+    },
+    "research_scan": {
+      "checked_areas": [
+        "India current affairs",
+        "Tamil Nadu court updates",
+        "Rajasthan/Udaipur water security",
+        "global geology and science",
+        "Yamuna water quality governance"
+      ],
+      "strongest_next_candidate": {
+        "headline": "The mountain roots beneath Antarctica—and the Indian connection to Gondwana",
+        "desk": "Discover / Originals / Science",
+        "status": "promising_but_full_primary_paper_review_required",
+        "why_it_matters": "Connects India's geological past to a major Gondwana reconstruction and a proposed environmental context for the Cambrian diversification.",
+        "verified_points": [
+          "ANU's 18 November 2026 research announcement says the team analysed 1,712 detrital zircon grains from sediments along the Antarctic continental margin.",
+          "The announcement dates the relevant Gondwana mountain-building interval to roughly 650–450 million years ago and links it to collisions involving Antarctica, India and Africa.",
+          "IFLScience's independent 25 November coverage explains the zircon evidence and reports the authors' proposed nutrient/carbon-burial mechanism; this causal link must be presented as a hypothesis, not established fact."
+        ],
+        "verification_gaps": [
+          "The DOI landing page for Earth and Planetary Science Letters paper 10.1016/j.epsl.2026.120330 could not be retrieved in this check; read the full paper before drafting.",
+          "Verify sampling sites, zircon age/pressure methods, reconstruction limits and exact quantitative claims against the paper.",
+          "Do not state that the mountains directly caused the Cambrian explosion; distinguish geological evidence from the authors' proposed environmental mechanism."
+        ],
+        "source_urls": [
+          "https://www.anu.edu.au/news/all-news/discovery-of-previously-unknown-gondwana-supermountains-found-under-antarctic-ice",
+          "https://www.iflscience.com/beneath-the-antarctic-ice-a-previously-unknown-gondwanan-supermountain-range-sleeps-85236",
+          "https://doi.org/10.1016/j.epsl.2026.120330"
+        ]
+      },
+      "other_candidates": [
+        {
+          "headline": "Udaipur's shrinking lake and reservoir storage: reconciling the November numbers",
+          "status": "hold_primary_WRD_reports_missing",
+          "verification_gap": "Hindustan Times reported 814.99 MCM (44.04%) for the 178-reservoir Udaipur zone on 25 November, while Rajasthan News 24 reported 767.02 MCM (41.45%) in a 16 November comparison. These figures are date-specific and cannot be reconciled without the original Rajasthan Water Resources Department reports, dates and capacity denominator.",
+          "source_urls": [
+            "https://www.hindustantimes.com/india-news/deficient-monsoon-leaves-udaipur-s-lakes-shrinking-raises-fears-of-tourism-slowdown-water-crisis-101795589891477.html",
+            "https://www.rajasthannews24.in/rajasthan/lakes-water-level-decrease-india"
+          ]
+        },
+        {
+          "headline": "The Supreme Court's Yamuna order and measurable water-quality accountability",
+          "status": "monitoring_only",
+          "verification_gap": "The 4 November order and November reporting confirm a proposed entry/exit monitoring framework, but the CPCB penalty formula and subsequent compliance data remain unverified.",
+          "source_urls": [
+            "https://api.sci.gov.in/supremecourt/2022/34600/34600_2022_9_301_76011_Order_04-Nov-2026.pdf",
+            "https://www.downtoearth.org.in/waste/daily-court-digest-major-environment-orders-november-18-2026",
+            "https://www.hindustantimes.com/india-news/should-be-held-accountable-penalised-sc-warns-states-uts-and-districts-of-fines-over-yamuna-pollution-101794877217271.html"
+          ]
+        }
+      ]
+    },
+    "social_distribution": {
+      "connected_networks": [
+        "facebook",
+        "instagram",
+        "linkedin",
+        "youtube"
+      ],
+      "scheduled_posts": [
+        {
+          "network": "facebook",
+          "post_id": 446461853,
+          "publication_local": "2026-11-30T10:00:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true
+        },
+        {
+          "network": "instagram",
+          "post_id": 446461888,
+          "publication_local": "2026-11-30T10:30:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true,
+          "media_alt_text": "A long-distance 2018 photograph of the hilltop Dargah at Thiruparankundram; contextual image, not the 28 November 2026 ceremony."
+        },
+        {
+          "network": "linkedin",
+          "post_id": 446461906,
+          "publication_local": "2026-11-30T11:00:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true
+        }
+      ],
+      "youtube": "connected_but_not_scheduled_no_finished_video_asset",
+      "unconnected_or_unavailable": [
+        "X",
+        "Threads",
+        "Pinterest",
+        "TikTok",
+        "Bluesky",
+        "Google Business Profile",
+        "Telegram"
+      ]
+    },
+    "draft_and_publication_status": {
+      "new_draft_prepared_this_check": false,
+      "new_article_published_this_check": false,
+      "new_social_campaign_created_this_check": false,
+      "next_action": "Complete primary-paper review for Gondwana candidate and obtain original WRD data for Udaipur; do not publish before the next eligible 48-hour check."
     }
   }
 }
