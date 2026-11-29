@@ -3,7 +3,7 @@
 **Desk:** India & World Briefs  
 **Location:** Antalya, Türkiye  
 **Updated:** 24 November 2026, 19:13 IST  
-**Status:** Verified draft; held under Vridhi's 48-hour publication rule  
+**Status:** Published 27 November 2026 at 7:38 PM IST. Canonical URL: https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/  
 **Proposed URL:** https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/
 
 COP31 closed in Antalya on 22 November without agreement on the presidency-led cover decision. Negotiations ran two days beyond the scheduled finish, with countries divided over fossil-fuel language and climate finance. But the summit did not end without outcomes: the UNFCCC says negotiators advanced work on just transition, climate finance and adaptation, alongside a separate electrification initiative.
