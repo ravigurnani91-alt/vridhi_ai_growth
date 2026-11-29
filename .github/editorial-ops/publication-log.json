@@ -1,21 +1,240 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-24T13:52:30Z",
+  "last_updated": "2026-11-29T14:36:54Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
-    "title": "Kathmandu, Beyond the Postcards",
-    "canonical_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/",
-    "publication_metadata_date": "2026-11-23",
-    "article_commit": "f7d643e5a2eb5ae6e0c4d3beeafec488af795851",
-    "article_commit_created_at_utc": "2026-11-23T11:35:15Z",
-    "article_commit_created_at_local": "2026-11-23T17:05:15+05:30",
-    "deployment_commit": null,
-    "deployment_completed_at": null,
-    "deployment_status": "public_collection_and_explore_listing_verified_live_on_2026-11-24; exact_first_deployment_time_not_retrieved",
-    "deployment_verification_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/"
+    "title": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions",
+    "canonical_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
+    "publication_metadata_date": "2026-11-29",
+    "publication_timestamp_local": "2026-11-29T20:01:17+05:30",
+    "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
+    "article_commit_created_at_utc": "2026-11-29T14:29:32Z",
+    "deployment_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
+    "deployment_completed_at": "2026-11-29T14:31:17Z",
+    "deployment_status": "github_pages_build_and_deploy_success; public_article_route_check_inconclusive",
+    "deployment_verification_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
+    "deployment_workflow_run_id": 46273208323,
+    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46273208323"
   },
   "current_run": {
+    "checked_at": "2026-11-29T14:36:54Z",
+    "checked_at_local": "2026-11-29T20:06:54+05:30",
+    "elapsed_since_previous_successful_publication": "48h 23m 17s",
+    "previous_successful_publication": {
+      "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
+      "canonical_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
+      "publication_metadata_date": "2026-11-27",
+      "publication_timestamp_local": "2026-11-27T19:38:00+05:30",
+      "status": "published_in_previous_cycle; retained in Journal and article index"
+    },
+    "publication_gate": "passed_48h_interval_from_last_successful_publication_timestamp",
+    "earliest_48h_threshold": "2026-12-01T14:31:17Z",
+    "earliest_48h_threshold_local": "2026-12-01T20:01:17+05:30",
+    "next_scheduled_check": "2026-12-01T19:00:00+05:30",
+    "next_eligible_scheduled_check": "2026-12-02T19:00:00+05:30",
+    "new_article_published": true,
+    "social_campaign_created": true,
+    "strongest_candidate": {
+      "headline": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions",
+      "canonical_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
+      "desk": "India & World Briefs",
+      "publication_metadata_date": "2026-11-29",
+      "fact_gate": "passed_for_narrow_event_and_interim_order; allegations and unresolved issues clearly separated",
+      "publication_status": "article_committed; article_index_and_sitemap_generated; GitHub Pages deployment workflow succeeded; public web-reader content check inconclusive",
+      "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
+      "article_commit_created_at_utc": "2026-11-29T14:29:32Z",
+      "journal_listing_commit": "26aa6c5851d38abeaea8dca738f47fab0d7adcf4",
+      "llms_guide_commit": "1fd1d7dee1d7eb5b85835a239ee158376336f063",
+      "article_index_workflow_commit": "22b2ea6488407e9748a4b52d386ebf663fded039",
+      "queue_maintenance_commit": "ef21d8ac84aaf77f74c1532bf65e88101cea1e49",
+      "sitemap_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
+      "deployment_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
+      "deployment_workflow_run_id": 46273208323,
+      "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46273208323",
+      "deployment_completed_at_utc": "2026-11-29T14:31:17Z",
+      "deployment_completed_at_local": "2026-11-29T20:01:17+05:30",
+      "deployment_status": "GitHub Pages build and deploy jobs completed successfully",
+      "public_content_check": "The public web reader returned a pre-update Journal snapshot and could not retrieve the new article route. This may be crawler/cache behaviour; direct live-page content verification remains inconclusive and must be rechecked.",
+      "article_word_count_approx": 420,
+      "image_provenance": "2018 contextual photograph by Mamichaelraj, Wikimedia Commons, CC BY-SA 4.0; caption and alt text explicitly state it is not the 28 November 2026 ceremony.",
+      "verification_gaps": [
+        "No subsequent court order after the 27 November record was found by the 29 November 20:06 IST check; recheck before any follow-up.",
+        "The 27 November record is a signed Supreme Court record hosted by LiveLaw; the source host is not the Court's own domain.",
+        "The public web reader did not confirm the newly deployed article page; the successful Pages workflow is recorded separately from this inconclusive direct content check."
+      ],
+      "source_urls": [
+        "https://www.livelaw.in/pdf_upload/2026/11/27/705542025116076494order27-nov-2026-714740.pdf",
+        "https://indianexpress.com/article/india/thirupparankundram-deepathoon-stone-pillar-lamp-lit-saturday-crpf-security-supreme-court-order-madurai-10982637/lite/",
+        "https://www.hindustantimes.com/india-news/karthigai-deepam-row-ceremonial-lamp-lit-atop-tirupparankundram-hill-101795868531296-amp.html",
+        "https://commons.wikimedia.org/wiki/File:Thirupparankundram_Dargah_on_top_of_the_Hills.jpg"
+      ]
+    },
+    "research_scan": {
+      "checked_at_local": "2026-11-29T20:06:54+05:30",
+      "areas": [
+        "India current affairs",
+        "Tamil Nadu court developments",
+        "Rajasthan/Udaipur water security",
+        "India environment and waste",
+        "global science and geology",
+        "international ocean governance"
+      ],
+      "strongest_next_monitoring_candidates": [
+        {
+          "headline": "Udaipur’s lakes are shrinking—but which water numbers should residents trust?",
+          "desk": "Earth",
+          "status": "monitoring_only_primary_data_reconciliation_required",
+          "why_it_matters": "Fresh November reporting points to falling storage across Udaipur’s interconnected lakes and reservoirs, with potential implications for drinking-water planning, catchments and the winter economy.",
+          "observed_data_and_limits": [
+            "Hindustan Times reported on 25 November that the 178-reservoir Udaipur water-resources zone held 814.99 MCM (44.04% of capacity), compared with a Rajasthan-wide average of 61.71%; it attributed the figures to WRD reports.",
+            "Rajasthan News 24 reported on 28 November that the WRD’s 16 October and 16 November comparison showed the Udaipur zone falling from 855.36 MCM (46.22%) to 767.02 MCM (41.45%). These are date-specific readings and should not be conflated with the later HT figure.",
+            "No original WRD status PDFs for the three reporting dates were located in this scan."
+          ],
+          "verification_gaps": [
+            "Obtain the original Rajasthan Water Resources Department reservoir-status reports for 16 October, 16 November and the late-November reading; reconcile dates, zone boundaries, capacity denominator and measurement units.",
+            "Verify rainfall totals with IMD and drinking-water supply claims with PHED; do not repeat predictions of an imminent crisis without official supply evidence.",
+            "Check the status of the Rajasthan High Court’s Udaipur water-body proceedings and any affidavits or new directions."
+          ],
+          "source_urls": [
+            "https://www.hindustantimes.com/india-news/deficient-monsoon-leaves-udaipur-s-lakes-shrinking-raises-fears-of-tourism-slowdown-water-crisis-101795589891477.html",
+            "https://www.rajasthannews24.in/rajasthan/lakes-water-level-decrease-india",
+            "https://city.imd.gov.in/citywx/extreme/JUN/udaipur2.htm",
+            "https://www.legalrepublic.in/high-courts/rajasthan-hc/rajasthan-hc-suo-motu-udaipur-lakes-water-bodies-conservation-2026/"
+          ]
+        },
+        {
+          "headline": "The mountain roots beneath Antarctica—and the Indian connection to Gondwana",
+          "desk": "Discover / Originals / Science",
+          "status": "research_ready_primary_paper_and_independent_expert_context_to_be_checked",
+          "why_it_matters": "An 18 November ANU research announcement describes zircon evidence for Himalayan-scale Gondwana mountain-building events between roughly 650 and 450 million years ago, involving the collision of Antarctica with India and Africa. It offers a strong India-linked global science story.",
+          "research_notes": [
+            "ANU says researchers analysed 1,712 detrital zircon grains recovered from sediments along the Antarctic continental margin.",
+            "The proposed link between mountain erosion, nutrient delivery, oxygenation and the Cambrian diversification is an interpretation/hypothesis, not a settled causal proof.",
+            "Live Science (25 November) includes outside expert caution that zircon evidence cannot by itself establish mountain height."
+          ],
+          "verification_gaps": [
+            "Read the primary Earth and Planetary Science Letters paper (DOI 10.1016/j.epsl.2026.120330) in full; ScienceDirect returned 403 in this run.",
+            "Check the authors’ exact reconstruction and uncertainty before describing the ranges as Himalayan-height mountains.",
+            "Use ANU as the research announcement, the paper as the primary source and Live Science only for independent expert context."
+          ],
+          "source_urls": [
+            "https://www.anu.edu.au/news/all-news/discovery-of-previously-unknown-gondwana-supermountains-found-under-antarctic-ice",
+            "https://www.livescience.com/planet-earth/antarctica/ancient-supermountains-under-antarctica-supercharged-complex-life-on-earth-study-claims-but-not-everyone-agrees",
+            "https://doi.org/10.1016/j.epsl.2026.120330"
+          ]
+        },
+        {
+          "headline": "Supreme Court’s Yamuna order shifts attention from infrastructure announcements to measurable accountability",
+          "desk": "Earth / India & World Briefs",
+          "status": "research_ready_monitoring",
+          "why_it_matters": "The 4 November 2026 order calls for water-quality monitoring across state and district boundaries, investigation of pollution incidents and accountability for deterioration.",
+          "verification_gaps": [
+            "Locate the CPCB’s proposed penalty formula and subsequent compliance data.",
+            "Check the next hearing listed for 13 January 2027 and any intervening order."
+          ],
+          "source_urls": [
+            "https://api.sci.gov.in/supremecourt/2022/34600/34600_2022_9_301_76011_Order_04-Nov-2026.pdf",
+            "https://www.downtoearth.org.in/amp/story/pollution/supreme-court-warns-of-penalties-for-yamuna-pollution-reviews-waste-management-progress"
+          ]
+        }
+      ]
+    },
+    "branch_audit": {
+      "repository": "ravigurnani91-alt/vridhi_ai_growth",
+      "approved_branch": "foundation/vridhi-umbrella",
+      "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
+      "final_public_content_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
+      "main_or_backups_modified": false,
+      "article_index_count": 28,
+      "sitemap_contains_canonical_url": true,
+      "journal_listing_updated_in_branch": true,
+      "llms_guide_updated": true,
+      "cop31_queue_marked_published": true
+    },
+    "metricool": {
+      "brand_id": 8031691,
+      "timezone": "Asia/Calcutta",
+      "connected_networks": [
+        "facebook",
+        "instagram",
+        "linkedin",
+        "youtube"
+      ],
+      "posts_verified_in_planner": [
+        {
+          "network": "facebook",
+          "post_id": 446461853,
+          "publication_date": "2026-11-30T10:00:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true,
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=-6902514621330864322"
+        },
+        {
+          "network": "instagram",
+          "post_id": 446461888,
+          "publication_date": "2026-11-30T10:30:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true,
+          "media_count": 1,
+          "media_alt_text": "A long-distance 2018 photograph of the hilltop Dargah at Thiruparankundram; contextual image, not the 28 November 2026 ceremony.",
+          "image_license": "Wikimedia Commons CC BY-SA 4.0",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=7669695771381746646"
+        },
+        {
+          "network": "linkedin",
+          "post_id": 446461906,
+          "publication_date": "2026-11-30T11:00:00+05:30",
+          "status": "PENDING",
+          "autoPublish": true,
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=-9122855807869958101"
+        }
+      ],
+      "youtube": {
+        "status": "not_scheduled",
+        "reason": "No finished video asset; an article or still image is not a video."
+      },
+      "unconnected_networks": [
+        "X",
+        "Threads",
+        "Pinterest",
+        "TikTok",
+        "Bluesky",
+        "Google Business Profile"
+      ],
+      "telegram": "Not connected through the current Metricool brand settings; no post claimed."
+    },
+    "technical_audit": {
+      "article_html": "One H1, canonical URL, meta description, Open Graph and Twitter metadata, valid NewsArticle JSON-LD, descriptive image alt text and source/caption attribution verified in the branch file.",
+      "article_index": "Build workflow regenerated articles.json; new article is first of 28 indexed articles.",
+      "sitemap": "Canonical URL added; Journal lastmod updated to 2026-11-29; IndexNow workflow completed successfully.",
+      "github_pages": "Build and deploy jobs succeeded for commit 0b32149e7fb8dc1bfec1a34436e597eab2250eb8.",
+      "public_url_check": "Inconclusive via public web reader; new article route could not be retrieved and Journal snapshot appeared stale. Recheck on next run.",
+      "analytics": "No fresh GA4 or Search Console traffic result was retrieved during this publishing run; do not infer users or growth from publication alone."
+    }
+  },
+  "previous_publications": [
+    {
+      "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
+      "canonical_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
+      "publication_metadata_date": "2026-11-27",
+      "publication_timestamp_local": "2026-11-27T19:38:00+05:30",
+      "status": "published_in_previous_cycle; retained in Journal and article index"
+    },
+    {
+      "title": "Kathmandu, Beyond the Postcards",
+      "canonical_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/",
+      "publication_metadata_date": "2026-11-23",
+      "article_commit": "f7d643e5a2eb5ae6e0c4d3beeafec488af795851",
+      "article_commit_created_at_utc": "2026-11-23T11:35:15Z",
+      "article_commit_created_at_local": "2026-11-23T17:05:15+05:30",
+      "deployment_commit": null,
+      "deployment_completed_at": null,
+      "deployment_status": "public_collection_and_explore_listing_verified_live_on_2026-11-24; exact_first_deployment_time_not_retrieved",
+      "deployment_verification_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/"
+    }
+  ],
+  "previous_run_summary": {
     "checked_at": "2026-11-24T13:43:38Z",
     "checked_at_local": "2026-11-24T19:13:38+05:30",
     "elapsed_since_latest_article_commit": "26h 8m 23s",
