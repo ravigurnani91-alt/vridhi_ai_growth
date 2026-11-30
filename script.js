@@ -451,6 +451,14 @@ loadVridhiBreakingTicker();
         send('file_download', { file_extension: url.pathname.split('.').pop().toLowerCase() });
       }
       if (url.hostname && url.hostname !== window.location.hostname) {
+        if (/(^|\\.)amazon\\.in$/i.test(url.hostname)) {
+          send('amazon_outbound_click', {
+            retailer: 'amazon.in',
+            link_text: String(target.innerText || target.getAttribute('aria-label') || 'Amazon link').trim().slice(0, 100),
+            link_url: url.href.slice(0, 500),
+            link_placement: target.closest('article') ? 'article' : (target.closest('footer') ? 'footer' : 'site')
+          });
+        }
         send('outbound_click', { link_domain: url.hostname });
       } else if (url.pathname !== window.location.pathname || url.hash) {
         const area = target.closest('nav') ? 'navigation'
