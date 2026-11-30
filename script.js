@@ -510,7 +510,7 @@ loadVridhiBreakingTicker();
     link.href = article.path;
     if (article.image) {
       const img = document.createElement('img');
-      img.src = article.image; img.alt = article.title; img.loading = 'lazy';
+      img.src = article.image; img.alt = article.imageAlt || article.title; img.loading = 'lazy';
       img.addEventListener('error', () => {
         img.remove();
         link.classList.remove('has-image');

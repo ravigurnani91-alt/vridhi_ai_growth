@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">COP31 climate negotiations — editorial illustration</title>
+<desc id="desc">An original editorial illustration showing a stylised planet, renewable energy symbols and a conference stage.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102d35"/><stop offset="1" stop-color="#254f4b"/></linearGradient>
+  <radialGradient id="globe" cx="35%" cy="28%" r="75%"><stop offset="0" stop-color="#d7e5c9"/><stop offset="1" stop-color="#6e9d8c"/></radialGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c78b"/><stop offset="1" stop-color="#c88e57"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="880" cy="260" r="205" fill="url(#globe)" opacity=".96"/>
+<path d="M730 150 Q790 115 835 145 L850 180 820 208 785 204 770 245 735 225 710 185Z" fill="#4b7766"/>
+<path d="M885 90 Q940 118 958 160 L938 192 972 230 950 270 905 255 880 214 850 195 858 145Z" fill="#4b7766"/>
+<path d="M790 300 Q835 278 875 300 L905 340 880 370 850 360 820 385 785 350Z" fill="#4b7766"/>
+<ellipse cx="880" cy="260" rx="205" ry="82" fill="none" stroke="#eff1dc" stroke-opacity=".55" stroke-width="3"/>
+<ellipse cx="880" cy="260" rx="105" ry="205" fill="none" stroke="#eff1dc" stroke-opacity=".45" stroke-width="3"/>
+<path d="M676 260 H1084 M700 185 H1060 M700 335 H1060" stroke="#eff1dc" stroke-opacity=".32" stroke-width="2" fill="none"/>
+<circle cx="1065" cy="108" r="38" fill="url(#sun)" opacity=".95"/>
+<g stroke="#d8e7cf" stroke-width="5" fill="none" opacity=".85">
+  <path d="M105 485 V305 M105 305 L58 350 M105 305 L152 350 M105 305 V245"/>
+  <path d="M215 485 V345 M215 345 L178 380 M215 345 L252 380 M215 345 V295"/>
+</g>
+<g fill="#d8e7cf" opacity=".85">
+  <circle cx="105" cy="235" r="12"/><circle cx="215" cy="285" r="10"/>
+  <path d="M105 305 L58 350 Q105 365 105 305Z M105 305 L152 350 Q105 365 105 305Z"/>
+  <path d="M215 345 L178 380 Q215 390 215 345Z M215 345 L252 380 Q215 390 215 345Z"/>
+</g>
+<path d="M0 505 Q180 470 355 505 T710 500 T1200 500 V675 H0Z" fill="#0b2028"/>
+<rect x="300" y="480" width="590" height="115" rx="6" fill="#d5dfcf" opacity=".12" stroke="#d5dfcf" stroke-opacity=".65" stroke-width="2"/>
+<rect x="340" y="510" width="510" height="8" fill="#d9b87d"/>
+<g fill="#d5dfcf">
+  <circle cx="425" cy="465" r="17"/><circle cx="520" cy="465" r="17"/><circle cx="615" cy="465" r="17"/><circle cx="710" cy="465" r="17"/><circle cx="805" cy="465" r="17"/>
+  <path d="M397 486 Q425 474 453 486 L460 525 H390Z M492 486 Q520 474 548 486 L555 525 H485Z M587 486 Q615 474 643 486 L650 525 H580Z M682 486 Q710 474 738 486 L745 525 H675Z M777 486 Q805 474 833 486 L840 525 H770Z"/>
+</g>
+<text x="78" y="92" fill="#d8e7cf" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">VRIDHI · INDIA &amp; WORLD BRIEFS</text>
+<text x="78" y="175" fill="#f6f2e7" font-family="Georgia, serif" font-size="72" font-weight="bold">COP31</text>
+<text x="82" y="222" fill="#e4c995" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">ANTALYA · 2026</text>
+<text x="82" y="625" fill="#d8e7cf" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">CLIMATE NEGOTIATIONS · ORIGINAL EDITORIAL ILLUSTRATION</text>
+</svg>

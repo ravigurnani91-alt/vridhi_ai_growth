@@ -77,7 +77,18 @@ jobs:
               page.on('pageerror', error => results.pageErrors.push({ viewport: name, message: error.message }));
               page.on('requestfailed', request => results.failedRequests.push({ viewport: name, url: request.url(), error: request.failure()?.errorText }));
               const response = await page.goto('https://vridhi.ink/?visual-qa=' + Date.now(), { waitUntil: 'networkidle', timeout: 90000 });
-              await page.waitForTimeout(5000);
+              await page.evaluate(async () => {
+                const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+                const step = Math.max(320, Math.floor(window.innerHeight * 0.8));
+                let y = 0;
+                while (y < document.body.scrollHeight) {
+                  window.scrollTo(0, y);
+                  await pause(250);
+                  y += step;
+                }
+                window.scrollTo(0, 0);
+              });
+              await page.waitForTimeout(2500);
               await page.screenshot({ path: 'qa-output/' + name + '-homepage.png', fullPage: true, animations: 'disabled' });
               const snapshot = await page.evaluate(() => {
                 const text = el => (el?.innerText || '').trim();
