@@ -771,3 +771,165 @@ loadVridhiBreakingTicker();
     else footer.appendChild(link);
   }
 })();
+
+
+// Vridhi contextual product discovery: two relevant Amazon.in search links inside each long-form story.
+// These are ordinary retailer links for now, not Associates Special Links. Replace with tagged links only after approval.
+(() => {
+  const path = location.pathname.replace(/\\/+$/, '') + '/';
+  const recommendations = {
+    '/journal/do-male-female-soldiers-shower-together-field/': [
+      ['Quick-dry microfibre travel towel', 'microfiber quick dry travel towel'],
+      ['Compact travel hygiene kit', 'travel hygiene kit toiletry organiser']
+    ],
+    '/journal/thiruparankundram-deepathoon-lamp-lit-2026/': [
+      ['Madurai & Tamil Nadu travel guide', 'Tamil Nadu travel guide book'],
+      ['South Indian temple architecture', 'South Indian temple architecture book']
+    ],
+    '/journal/cop31-ends-without-overarching-climate-deal/': [
+      ['Climate policy & energy transition reading', 'climate change policy energy transition books'],
+      ['Reusable everyday essentials', 'reusable stainless steel water bottle']
+    ],
+    '/originals/history/thiruparankundram-history-timeline/': [
+      ['South Indian temple architecture', 'South Indian temple architecture book'],
+      ['Tamil Nadu travel guide', 'Tamil Nadu travel guide book']
+    ],
+    '/journal/dholavira-water-city/': [
+      ['Kutch & Gujarat travel guide', 'Kutch Gujarat travel guide book'],
+      ['Desert field essentials', 'wide brim sun hat lightweight hiking daypack']
+    ],
+    '/journal/india-groundwater-rajasthan-2025/': [
+      ['Rainwater harvesting guide', 'rainwater harvesting home guide book India'],
+      ['Home water-saving fittings', 'water saving tap aerator shower head']
+    ],
+    '/originals/aravalli-definition-deadline-2026/': [
+      ['Aravalli & Rajasthan nature reading', 'Aravalli hills Rajasthan nature book'],
+      ['Day-hike essentials', 'lightweight hiking daypack trekking shoes']
+    ],
+    '/journal/vaibhav-sooryavanshi-204-record-innings/': [
+      ['Cricket practice kit', 'cricket batting practice kit'],
+      ['Cricket coaching & technique books', 'cricket coaching technique book']
+    ],
+    '/journal/kashmir-satisar-legend/': [
+      ['Kashmir travel guide', 'Kashmir travel guide book'],
+      ['Kashmir history & culture reading', 'Kashmir history culture book']
+    ],
+    '/journal/burzahom-burials-five-wild-dogs/': [
+      ['Archaeology & prehistory reading', 'Indian archaeology prehistory book'],
+      ['Field notebook for observations', 'waterproof field notebook']
+    ],
+    '/journal/burzahom-life-underground-5000-years-ago/': [
+      ['Neolithic life & archaeology reading', 'Neolithic archaeology book'],
+      ['Sketchbook for field notes', 'hardcover unruled sketchbook']
+    ],
+    '/journal/ancient-kashmir-megaliths-mountain-connections/': [
+      ['Kashmir walking & travel guide', 'Kashmir trekking travel guide'],
+      ['Comfortable walking shoes', 'lightweight trekking walking shoes']
+    ],
+    '/journal/kalhana-rajatarangini-kashmir-history/': [
+      ['Rajatarangini by Kalhana', 'Rajatarangini Kalhana translation book'],
+      ['Indian history reading', 'medieval Indian history book']
+    ],
+    '/journal/kashmir-nagas-who-were-they/': [
+      ['Nilamata Purana', 'Nilamata Purana translation book'],
+      ['Kashmir history reading', 'Kashmir history book']
+    ],
+    '/journal/ashoka-mauryan-kashmir-buddhism/': [
+      ['Ashoka & the Mauryan Empire', 'Ashoka Mauryan empire history book'],
+      ['Buddhist history of India', 'Buddhism ancient India history book']
+    ],
+    '/journal/kanishka-kushan-kashmir-buddhist-learning/': [
+      ['Kushan Empire history', 'Kushan empire history book'],
+      ['Buddhist art & philosophy', 'Buddhist art history book']
+    ],
+    '/journal/lalitaditya-martand-sun-temple-kashmir/': [
+      ['Kashmir heritage travel guide', 'Kashmir heritage travel guide'],
+      ['Indian temple architecture', 'Indian temple architecture history book']
+    ],
+    '/journal/abhinavagupta-kashmir-philosophy/': [
+      ['Abhinavagupta & Kashmir Shaivism', 'Abhinavagupta Kashmir Shaivism book'],
+      ['Indian philosophy reading', 'Indian philosophy introduction book']
+    ],
+    '/journal/india-solid-waste-rules-2026/': [
+      ['Home waste segregation bins', 'three compartment waste segregation bins home'],
+      ['Home composting starter kit', 'home composting bin starter kit']
+    ],
+    '/journal/why-water-scarcity-is-not-only-rainfall/': [
+      ['Rainwater harvesting guide', 'rainwater harvesting guide India'],
+      ['Water-saving home fittings', 'water saving shower head tap aerator']
+    ],
+    '/journal/where-city-waste-goes/': [
+      ['Kitchen waste segregation set', 'wet dry waste segregation bins kitchen'],
+      ['Composting for beginners', 'home composting book India']
+    ],
+    '/journal/jantar-mantar-jaipur-astronomy-architecture/': [
+      ['Beginner astronomy guide', 'beginner astronomy book India'],
+      ['Stargazing binoculars', 'astronomy binoculars stargazing']
+    ],
+    '/journal/abandoned-villages-why-people-leave/': [
+      ['Rural India & migration reading', 'rural India migration sociology book'],
+      ['Responsible walking-trip essentials', 'lightweight daypack reusable water bottle']
+    ],
+    '/journal/why-lakes-turn-green/': [
+      ['Freshwater ecology reading', 'freshwater ecology lakes book'],
+      ['Nature observation field journal', 'field observation notebook nature journal']
+    ],
+    '/journal/why-humans-create-myths-and-gods/': [
+      ['World mythology collection', 'world mythology stories book'],
+      ['Indian folklore & mythology', 'Indian mythology folklore book']
+    ],
+    '/journal/kashmir-before-recorded-history/': [
+      ['Kashmir history & archaeology', 'Kashmir archaeology history book'],
+      ['Kashmir travel guide', 'Kashmir travel guide book']
+    ]
+  };
+  const picks = recommendations[path];
+  const article = document.querySelector('article.article-body');
+  if (!picks || !article || article.querySelector('[data-vridhi-product-picks]')) return;
+
+  const styleId = 'vridhi-product-picks-style';
+  if (!document.getElementById(styleId)) {
+    const style = document.createElement('style');
+    style.id = styleId;
+    style.textContent = `
+      .vridhi-product-picks{margin:34px 0 38px;padding:20px 22px;border:1px solid #d9ded5;background:linear-gradient(135deg,#f5f5ef,#fbfaf6);border-radius:12px}
+      .vridhi-product-picks .vp-eyebrow{margin:0 0 6px;font:10px/1.4 var(--mono,monospace);letter-spacing:.12em;text-transform:uppercase;color:#667466}
+      .vridhi-product-picks h3{margin:0 0 14px;font:500 23px/1.2 var(--serif,Georgia,serif);color:#26372e}
+      .vridhi-product-picks .vp-links{display:flex;flex-wrap:wrap;gap:9px}
+      .vridhi-product-picks a{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid #d6ddd2;border-radius:7px;background:#fff;color:#314d3c;text-decoration:none;font-size:13px;line-height:1.4}
+      .vridhi-product-picks a:hover{border-color:#829783;background:#f9fbf7}
+      .vridhi-product-picks .vp-note{margin:12px 0 0;font:11px/1.5 var(--sans,Arial,sans-serif);color:#737a70}
+      @media(max-width:600px){.vridhi-product-picks{padding:17px}.vridhi-product-picks h3{font-size:21px}.vridhi-product-picks .vp-links{display:grid}.vridhi-product-picks a{width:100%;box-sizing:border-box}}
+    `;
+    document.head.appendChild(style);
+  }
+
+  const section = document.createElement('aside');
+  section.className = 'vridhi-product-picks';
+  section.setAttribute('data-vridhi-product-picks', 'true');
+  section.setAttribute('aria-label', 'Related products and reading');
+  const eyebrow = document.createElement('p');
+  eyebrow.className = 'vp-eyebrow';
+  eyebrow.textContent = 'CURATED AROUND THIS STORY';
+  const heading = document.createElement('h3');
+  heading.textContent = 'Useful finds & further reading';
+  const links = document.createElement('div');
+  links.className = 'vp-links';
+  picks.forEach(([label, query]) => {
+    const link = document.createElement('a');
+    link.href = 'https://www.amazon.in/s?k=' + encodeURIComponent(query);
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = label + ' ↗';
+    links.appendChild(link);
+  });
+  const note = document.createElement('p');
+  note.className = 'vp-note';
+  note.textContent = 'Opens Amazon.in search results. These are standard retailer links, not affiliate links.';
+  section.append(eyebrow, heading, links, note);
+
+  const paragraphs = [...article.querySelectorAll(':scope > p')];
+  const insertionPoint = paragraphs[Math.min(1, paragraphs.length - 1)];
+  if (insertionPoint) insertionPoint.insertAdjacentElement('afterend', section);
+  else article.appendChild(section);
+})();
