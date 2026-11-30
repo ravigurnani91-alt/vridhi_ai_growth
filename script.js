@@ -776,7 +776,7 @@ loadVridhiBreakingTicker();
 // Vridhi contextual product discovery: two relevant Amazon.in search links inside each long-form story.
 // These are ordinary retailer links for now, not Associates Special Links. Replace with tagged links only after approval.
 (() => {
-  const path = location.pathname.replace(/\\/+$/, '') + '/';
+  const path = location.pathname.replace(/\/+$/, '') + '/';
   const recommendations = {
     '/journal/do-male-female-soldiers-shower-together-field/': [
       ['Quick-dry microfibre travel towel', 'microfiber quick dry travel towel'],
