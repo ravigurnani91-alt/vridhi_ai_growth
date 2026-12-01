@@ -1,156 +1,107 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T14:48:00Z",
+  "last_updated": "2026-12-01T13:53:15Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
-    "title": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions",
-    "canonical_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
-    "publication_metadata_date": "2026-11-29",
-    "publication_timestamp_local": "2026-11-29T20:01:17+05:30",
-    "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
-    "article_commit_created_at_utc": "2026-11-29T14:29:32Z",
-    "deployment_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
-    "deployment_completed_at": "2026-11-29T14:31:17Z",
-    "deployment_status": "github_pages_build_and_deploy_success; public_article_route_check_inconclusive",
-    "deployment_verification_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
-    "deployment_workflow_run_id": 46273208323,
-    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46273208323"
+    "title": "Do Male and Female Soldiers Shower Together? The Field Reality Is More Complicated",
+    "canonical_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
+    "publication_metadata_date": "2026-11-30",
+    "publication_timestamp_local": "2026-11-30T10:24:55+05:30",
+    "publication_timestamp_basis": "Completion of the first successful GitHub Pages build and deploy containing the article; the public page's rendered content could not be independently confirmed.",
+    "article_commit": "1f446d8daff8f76674d277af82d03e3635554b1a",
+    "article_commit_created_at_utc": "2026-11-30T04:53:58Z",
+    "deployment_commit": "2a1e220a49ab7a9a5b5e55888eeeda0fe08c21fa",
+    "deployment_completed_at": "2026-11-30T04:54:55Z",
+    "deployment_status": "github_pages_build_and_deploy_success; public_journal_reader_returned_stale_27_november_snapshot; direct_article_route_check_inconclusive",
+    "deployment_verification_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
+    "deployment_workflow_run_id": 46356143045,
+    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46356143045"
   },
   "current_run": {
-    "checked_at": "2026-11-29T14:36:54Z",
-    "checked_at_local": "2026-11-29T20:06:54+05:30",
-    "elapsed_since_previous_successful_publication": "48h 23m 17s",
-    "previous_successful_publication": {
-      "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
-      "canonical_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
-      "publication_metadata_date": "2026-11-27",
-      "publication_timestamp_local": "2026-11-27T19:38:00+05:30",
-      "status": "published_in_previous_cycle; retained in Journal and article index"
-    },
-    "publication_gate": "passed_48h_interval_from_last_successful_publication_timestamp",
-    "earliest_48h_threshold": "2026-12-01T14:31:17Z",
-    "earliest_48h_threshold_local": "2026-12-01T20:01:17+05:30",
-    "next_scheduled_check": "2026-12-01T19:00:00+05:30",
-    "next_eligible_scheduled_check": "2026-12-02T19:00:00+05:30",
-    "new_article_published": true,
-    "social_campaign_created": true,
+    "checked_at": "2026-12-01T13:53:15Z",
+    "checked_at_local": "2026-12-01T19:23:15+05:30",
+    "elapsed_since_latest_article_deployment": "32h 58m 20s",
+    "publication_gate": "held_less_than_48h_since_latest_article_deployment",
+    "earliest_48h_threshold": "2026-12-02T04:54:55Z",
+    "earliest_48h_threshold_local": "2026-12-02T10:24:55+05:30",
+    "next_scheduled_check": "2026-12-02T19:00:00+05:30",
+    "new_article_published": false,
+    "social_campaign_created": false,
     "strongest_candidate": {
-      "headline": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions",
-      "canonical_url": "https://vridhi.ink/journal/thiruparankundram-deepathoon-lamp-lit-2026/",
-      "desk": "India & World Briefs",
-      "publication_metadata_date": "2026-11-29",
-      "fact_gate": "passed_for_narrow_event_and_interim_order; allegations and unresolved issues clearly separated",
-      "publication_status": "article_committed; article_index_and_sitemap_generated; GitHub Pages deployment workflow succeeded; public web-reader content check inconclusive",
-      "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
-      "article_commit_created_at_utc": "2026-11-29T14:29:32Z",
-      "journal_listing_commit": "26aa6c5851d38abeaea8dca738f47fab0d7adcf4",
-      "llms_guide_commit": "1fd1d7dee1d7eb5b85835a239ee158376336f063",
-      "article_index_workflow_commit": "22b2ea6488407e9748a4b52d386ebf663fded039",
-      "queue_maintenance_commit": "ef21d8ac84aaf77f74c1532bf65e88101cea1e49",
-      "sitemap_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
-      "deployment_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
-      "deployment_workflow_run_id": 46273208323,
-      "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46273208323",
-      "deployment_completed_at_utc": "2026-11-29T14:31:17Z",
-      "deployment_completed_at_local": "2026-11-29T20:01:17+05:30",
-      "deployment_status": "GitHub Pages build and deploy jobs completed successfully",
-      "public_content_check": "The public web reader returned a pre-update Journal snapshot and could not retrieve the new article route. This may be crawler/cache behaviour; direct live-page content verification remains inconclusive and must be rechecked.",
-      "article_word_count_approx": 420,
-      "image_provenance": "2018 contextual photograph by Mamichaelraj, Wikimedia Commons, CC BY-SA 4.0; caption and alt text explicitly state it is not the 28 November 2026 ceremony.",
-      "verification_gaps": [
-        "No subsequent court order after the 27 November record was found by the 29 November 20:06 IST check; recheck before any follow-up.",
-        "The 27 November record is a signed Supreme Court record hosted by LiveLaw; the source host is not the Court's own domain.",
-        "The public web reader did not confirm the newly deployed article page; the successful Pages workflow is recorded separately from this inconclusive direct content check."
+      "headline": "Maharashtra Restricts Drinking-Water Use for Construction, Gardening and Vehicle Washing",
+      "canonical_url_proposed": "https://vridhi.ink/journal/maharashtra-potable-water-restrictions-2026/",
+      "desk": "Earth / India & World Briefs",
+      "status": "draft_held_pending_primary_government_resolution",
+      "why_it_matters": "A statewide restriction on potable water for selected non-drinking uses affects households, construction, public works and vehicle-washing businesses during a reported drought period.",
+      "confirmed_by_reporting": [
+        "Maharashtra Water Supply and Sanitation Department circular reportedly dated 30 November 2026.",
+        "Restrictions reported for construction, cement-road works, gardening, commercial vehicle-washing centres and personal vehicle washing.",
+        "Non-potable water or treated wastewater is the reported alternative; drinking-water scheme sources must not be diverted.",
+        "The restriction is reported to apply in urban and rural areas until the next monsoon."
       ],
       "source_urls": [
-        "https://www.livelaw.in/pdf_upload/2026/11/27/705542025116076494order27-nov-2026-714740.pdf",
-        "https://indianexpress.com/article/india/thirupparankundram-deepathoon-stone-pillar-lamp-lit-saturday-crpf-security-supreme-court-order-madurai-10982637/lite/",
-        "https://www.hindustantimes.com/india-news/karthigai-deepam-row-ceremonial-lamp-lit-atop-tirupparankundram-hill-101795868531296-amp.html",
-        "https://commons.wikimedia.org/wiki/File:Thirupparankundram_Dargah_on_top_of_the_Hills.jpg"
-      ]
+        "https://x.com/cbawankule/status/2127377970922963098",
+        "https://indianexpress.com/article/cities/pune/maharashtra-drinking-water-use-restrictions-next-monsoon-10986171/",
+        "https://timesofindia.indiatimes.com/city/nashik/state-govt-bans-use-of-drinking-water-for-construction-gardening-vehicle-washing-till-monsoon/articleshow/136304004.cms",
+        "https://www.freepressjournal.in/mumbai/maharashtra-govt-bans-drinking-water-use-for-construction-gardening-and-vehicle-washing-amid-scarcity",
+        "https://m.rediff.com/news/commentary/2026/dec/01/maha-govt-prohibits-drinking-water-use-for-construction-vehicle-washing/aebd259f5c18e2625002dde87d02e582"
+      ],
+      "verification_gaps": [
+        "Original signed Government Resolution/circular and its GR number not retrieved from the official Maharashtra repository.",
+        "The reported 310-taluka drought figure requires the underlying government notification/list.",
+        "Exact enforcement commencement, local-body standing orders, exemptions and penalties require primary-document confirmation.",
+        "IMD rainfall and reservoir data must be checked before adding quantitative drought context."
+      ],
+      "draft_file": ".github/editorial-ops/queue/maharashtra-potable-water-restrictions-2026-12-01.md",
+      "draft_commit": "d0ea44b0497b0e9b975bec6790cd137641287451",
+      "publication_status": "draft_saved_to_hidden_editorial_queue; not published; hard verification gate not passed"
     },
     "research_scan": {
-      "checked_at_local": "2026-11-29T20:06:54+05:30",
+      "checked_at_local": "2026-12-01T19:23:15+05:30",
       "areas": [
         "India current affairs",
-        "Tamil Nadu court developments",
-        "Rajasthan/Udaipur water security",
-        "India environment and waste",
-        "global science and geology",
-        "international ocean governance"
+        "Maharashtra water and drought policy",
+        "Udaipur/Rajasthan water security",
+        "India environmental reporting",
+        "archaeology and heritage",
+        "global science and environment"
       ],
       "strongest_next_monitoring_candidates": [
         {
-          "headline": "Udaipur’s lakes are shrinking—but which water numbers should residents trust?",
-          "desk": "Earth",
-          "status": "monitoring_only_primary_data_reconciliation_required",
-          "why_it_matters": "Fresh November reporting points to falling storage across Udaipur’s interconnected lakes and reservoirs, with potential implications for drinking-water planning, catchments and the winter economy.",
-          "observed_data_and_limits": [
-            "Hindustan Times reported on 25 November that the 178-reservoir Udaipur water-resources zone held 814.99 MCM (44.04% of capacity), compared with a Rajasthan-wide average of 61.71%; it attributed the figures to WRD reports.",
-            "Rajasthan News 24 reported on 28 November that the WRD’s 16 October and 16 November comparison showed the Udaipur zone falling from 855.36 MCM (46.22%) to 767.02 MCM (41.45%). These are date-specific readings and should not be conflated with the later HT figure.",
-            "No original WRD status PDFs for the three reporting dates were located in this scan."
-          ],
-          "verification_gaps": [
-            "Obtain the original Rajasthan Water Resources Department reservoir-status reports for 16 October, 16 November and the late-November reading; reconcile dates, zone boundaries, capacity denominator and measurement units.",
-            "Verify rainfall totals with IMD and drinking-water supply claims with PHED; do not repeat predictions of an imminent crisis without official supply evidence.",
-            "Check the status of the Rajasthan High Court’s Udaipur water-body proceedings and any affidavits or new directions."
-          ],
+          "headline": "Maharashtra restricts potable water use for selected activities until the next monsoon",
+          "status": "draft_held_primary_order_required",
+          "source_urls": [
+            "https://x.com/cbawankule/status/2127377970922963098",
+            "https://indianexpress.com/article/cities/pune/maharashtra-drinking-water-use-restrictions-next-monsoon-10986171/",
+            "https://timesofindia.indiatimes.com/city/nashik/state-govt-bans-use-of-drinking-water-for-construction-gardening-vehicle-washing-till-monsoon/articleshow/136304004.cms",
+            "https://www.freepressjournal.in/mumbai/maharashtra-govt-bans-drinking-water-use-for-construction-gardening-and-vehicle-washing-amid-scarcity",
+            "https://m.rediff.com/news/commentary/2026/dec/01/maha-govt-prohibits-drinking-water-use-for-construction-vehicle-washing/aebd259f5c18e2625002dde87d02e582"
+          ]
+        },
+        {
+          "headline": "Udaipur reservoir levels and the gap between storage statistics and household supply",
+          "status": "monitoring_only_primary_WRD_reports_and_PHED_supply_data_required",
           "source_urls": [
             "https://www.hindustantimes.com/india-news/deficient-monsoon-leaves-udaipur-s-lakes-shrinking-raises-fears-of-tourism-slowdown-water-crisis-101795589891477.html",
             "https://www.rajasthannews24.in/rajasthan/lakes-water-level-decrease-india",
-            "https://city.imd.gov.in/citywx/extreme/JUN/udaipur2.htm",
-            "https://www.legalrepublic.in/high-courts/rajasthan-hc/rajasthan-hc-suo-motu-udaipur-lakes-water-bodies-conservation-2026/"
+            "https://city.imd.gov.in/citywx/extreme/JUN/udaipur2.htm"
           ]
         },
         {
-          "headline": "The mountain roots beneath Antarctica—and the Indian connection to Gondwana",
-          "desk": "Discover / Originals / Science",
-          "status": "research_ready_primary_paper_and_independent_expert_context_to_be_checked",
-          "why_it_matters": "An 18 November ANU research announcement describes zircon evidence for Himalayan-scale Gondwana mountain-building events between roughly 650 and 450 million years ago, involving the collision of Antarctica with India and Africa. It offers a strong India-linked global science story.",
-          "research_notes": [
-            "ANU says researchers analysed 1,712 detrital zircon grains recovered from sediments along the Antarctic continental margin.",
-            "The proposed link between mountain erosion, nutrient delivery, oxygenation and the Cambrian diversification is an interpretation/hypothesis, not a settled causal proof.",
-            "Live Science (25 November) includes outside expert caution that zircon evidence cannot by itself establish mountain height."
-          ],
-          "verification_gaps": [
-            "Read the primary Earth and Planetary Science Letters paper (DOI 10.1016/j.epsl.2026.120330) in full; ScienceDirect returned 403 in this run.",
-            "Check the authors’ exact reconstruction and uncertainty before describing the ranges as Himalayan-height mountains.",
-            "Use ANU as the research announcement, the paper as the primary source and Live Science only for independent expert context."
-          ],
-          "source_urls": [
-            "https://www.anu.edu.au/news/all-news/discovery-of-previously-unknown-gondwana-supermountains-found-under-antarctic-ice",
-            "https://www.livescience.com/planet-earth/antarctica/ancient-supermountains-under-antarctica-supercharged-complex-life-on-earth-study-claims-but-not-everyone-agrees",
-            "https://doi.org/10.1016/j.epsl.2026.120330"
-          ]
-        },
-        {
-          "headline": "Supreme Court’s Yamuna order shifts attention from infrastructure announcements to measurable accountability",
-          "desk": "Earth / India & World Briefs",
-          "status": "research_ready_monitoring",
-          "why_it_matters": "The 4 November 2026 order calls for water-quality monitoring across state and district boundaries, investigation of pollution incidents and accountability for deterioration.",
-          "verification_gaps": [
-            "Locate the CPCB’s proposed penalty formula and subsequent compliance data.",
-            "Check the next hearing listed for 13 January 2027 and any intervening order."
-          ],
-          "source_urls": [
-            "https://api.sci.gov.in/supremecourt/2022/34600/34600_2022_9_301_76011_Order_04-Nov-2026.pdf",
-            "https://www.downtoearth.org.in/amp/story/pollution/supreme-court-warns-of-penalties-for-yamuna-pollution-reviews-waste-management-progress"
-          ]
+          "headline": "India and world current-affairs developments, heritage and science leads",
+          "status": "scan_only_no_other_candidate_passed_a_stronger_primary-source_and_independent-corroboration_gate"
         }
       ]
     },
     "branch_audit": {
       "repository": "ravigurnani91-alt/vridhi_ai_growth",
       "approved_branch": "foundation/vridhi-umbrella",
-      "article_commit": "cf17952ad101496e1b58544d78fcec5b2475b285",
-      "final_public_content_commit": "0b32149e7fb8dc1bfec1a34436e597eab2250eb8",
-      "main_or_backups_modified": false,
+      "latest_public_site_source_commit": "d0c4e5d6647ab09ff6ce1c9d5d7c25a09ea91b99",
+      "queue_maintenance_commit": "d0ea44b0497b0e9b975bec6790cd137641287451",
+      "queue_item_path": ".github/editorial-ops/queue/maharashtra-potable-water-restrictions-2026-12-01.md",
       "article_index_count": 28,
-      "sitemap_contains_canonical_url": true,
-      "journal_listing_updated_in_branch": true,
-      "llms_guide_updated": true,
-      "cop31_queue_marked_published": true
+      "main_or_backups_modified": false
     },
     "metricool": {
       "brand_id": 8031691,
@@ -161,39 +112,52 @@
         "linkedin",
         "youtube"
       ],
-      "posts_verified_in_planner": [
+      "latest_article_distribution": [
         {
           "network": "facebook",
-          "post_id": 446461853,
-          "publication_date": "2026-11-30T10:00:00+05:30",
-          "status": "PENDING",
-          "autoPublish": true,
-          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=-6902514621330864322"
-        },
-        {
-          "network": "instagram",
-          "post_id": 446461888,
-          "publication_date": "2026-11-30T10:30:00+05:30",
-          "status": "PENDING",
-          "autoPublish": true,
-          "media_count": 1,
-          "media_alt_text": "A long-distance 2018 photograph of the hilltop Dargah at Thiruparankundram; contextual image, not the 28 November 2026 ceremony.",
-          "image_license": "Wikimedia Commons CC BY-SA 4.0",
-          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=7669695771381746646"
+          "status": "published",
+          "publication_date": "2026-11-30T11:30:00+05:30",
+          "public_url": "https://facebook.com/1088130617606429/posts/1092835970469227"
         },
         {
           "network": "linkedin",
-          "post_id": 446461906,
-          "publication_date": "2026-11-30T11:00:00+05:30",
-          "status": "PENDING",
-          "autoPublish": true,
-          "planner_url": "https://app.metricool.com/planner/calendar?blogId=8031691&openWithPostUuid=-9122855807869958101"
+          "status": "published",
+          "publication_date": "2026-11-30T11:45:00+05:30",
+          "public_url": "https://linkedin.com/feed/update/urn:li:share:7533051072426637056"
+        },
+        {
+          "network": "instagram",
+          "status": "not_scheduled_for_this_article"
+        },
+        {
+          "network": "youtube",
+          "status": "not_scheduled_no_finished_video_asset"
         }
       ],
-      "youtube": {
-        "status": "not_scheduled",
-        "reason": "No finished video asset; an article or still image is not a video."
-      },
+      "existing_instagram_queue": [
+        {
+          "publication_date": "2026-12-01T19:00:00+05:30",
+          "status": "published",
+          "article": "The People Who Built Their Homes Underground",
+          "public_url": "https://www.instagram.com/p/DgaF3q6iEAE/"
+        },
+        {
+          "publication_date": "2026-12-02T19:00:00+05:30",
+          "status": "pending",
+          "article": "When Giant Stones Rose in Kashmir"
+        },
+        {
+          "publication_date": "2026-12-03T19:00:00+05:30",
+          "status": "pending",
+          "article": "The Man Who Tried to Record Kashmir's Entire Past"
+        },
+        {
+          "publication_date": "2026-12-04T19:00:00+05:30",
+          "status": "pending",
+          "article": "Who Were the Nagas of Ancient Kashmir?"
+        }
+      ],
+      "no_new_campaign_created": true,
       "unconnected_networks": [
         "X",
         "Threads",
@@ -201,16 +165,17 @@
         "TikTok",
         "Bluesky",
         "Google Business Profile"
-      ],
-      "telegram": "Not connected through the current Metricool brand settings; no post claimed."
+      ]
     },
     "technical_audit": {
-      "article_html": "One H1, canonical URL, meta description, Open Graph and Twitter metadata, valid NewsArticle JSON-LD, descriptive image alt text and source/caption attribution verified in the branch file.",
-      "article_index": "Build workflow regenerated articles.json; new article is first of 28 indexed articles.",
-      "sitemap": "Canonical URL added; Journal lastmod updated to 2026-11-29; IndexNow workflow completed successfully.",
-      "github_pages": "Build and deploy jobs succeeded for commit 0b32149e7fb8dc1bfec1a34436e597eab2250eb8.",
-      "public_url_check": "Inconclusive via public web reader; new article route could not be retrieved and Journal snapshot appeared stale. Recheck on next run.",
-      "analytics": "No fresh GA4 or Search Console traffic result was retrieved during this publishing run; do not infer users or growth from publication alone."
+      "latest_pages_workflow_run_id": 46553972976,
+      "latest_pages_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46553972976",
+      "latest_pages_workflow_status": "build_success_and_deploy_success",
+      "latest_pages_deployment_commit": "d0c4e5d6647ab09ff6ce1c9d5d7c25a09ea91b99",
+      "public_journal_check": "available web reader returned an older 27 November Journal snapshot despite successful later Pages deployments",
+      "public_article_route_check": "direct article route was inaccessible to the available public reader",
+      "live_rendering_status": "inconclusive; do not claim independently verified live article content",
+      "no_new_public_content_deployed_this_run": true
     }
   },
   "previous_publications": [
