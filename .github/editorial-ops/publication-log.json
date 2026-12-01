@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:53:15Z",
+  "last_updated": "2026-12-01T13:58:30Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
@@ -19,8 +19,8 @@
     "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46356143045"
   },
   "current_run": {
-    "checked_at": "2026-12-01T13:53:15Z",
-    "checked_at_local": "2026-12-01T19:23:15+05:30",
+    "checked_at": "2026-12-01T13:58:30Z",
+    "checked_at_local": "2026-12-01T19:28:30+05:30",
     "elapsed_since_latest_article_deployment": "32h 58m 20s",
     "publication_gate": "held_less_than_48h_since_latest_article_deployment",
     "earliest_48h_threshold": "2026-12-02T04:54:55Z",
@@ -45,17 +45,26 @@
         "https://indianexpress.com/article/cities/pune/maharashtra-drinking-water-use-restrictions-next-monsoon-10986171/",
         "https://timesofindia.indiatimes.com/city/nashik/state-govt-bans-use-of-drinking-water-for-construction-gardening-vehicle-washing-till-monsoon/articleshow/136304004.cms",
         "https://www.freepressjournal.in/mumbai/maharashtra-govt-bans-drinking-water-use-for-construction-gardening-and-vehicle-washing-amid-scarcity",
-        "https://m.rediff.com/news/commentary/2026/dec/01/maha-govt-prohibits-drinking-water-use-for-construction-vehicle-washing/aebd259f5c18e2625002dde87d02e582"
+        "https://m.rediff.com/news/commentary/2026/dec/01/maha-govt-prohibits-drinking-water-use-for-construction-vehicle-washing/aebd259f5c18e2625002dde87d02e582",
+        "https://mymaharashtra.in/maharashtra/pinyache-pani-bandhkam-bagkam-vahane-dhune-bandi-maharashtra-paripatrak-11073",
+        "https://kattanews.in/maharashtra-drinking-water-use-ban-2026/",
+        "https://rnuairpune.blogspot.com/2026/12/air-pune-regional-news-0710-am-on.html"
       ],
       "verification_gaps": [
-        "Original signed Government Resolution/circular and its GR number not retrieved from the official Maharashtra repository.",
+        "Original signed Government Resolution/circular PDF has not been retrieved directly from the official GR portal. Secondary sources identify it as टंचाई-२०२६/प्र.क्र.७७/पापु-१४, portal code 202611301527223128; verify against the signed document before publication.",
         "The reported 310-taluka drought figure requires the underlying government notification/list.",
         "Exact enforcement commencement, local-body standing orders, exemptions and penalties require primary-document confirmation.",
         "IMD rainfall and reservoir data must be checked before adding quantitative drought context."
       ],
       "draft_file": ".github/editorial-ops/queue/maharashtra-potable-water-restrictions-2026-12-01.md",
-      "draft_commit": "d0ea44b0497b0e9b975bec6790cd137641287451",
-      "publication_status": "draft_saved_to_hidden_editorial_queue; not published; hard verification gate not passed"
+      "draft_commit": "fa2e42cfead084ef518f4ff3cab7d720a864ddcf",
+      "publication_status": "draft_saved_to_hidden_editorial_queue; not published; hard verification gate not passed",
+      "reported_circular_identifier": {
+        "department": "Maharashtra Water Supply and Sanitation Department",
+        "circular_number": "टंचाई-२०२६/प्र.क्र.७७/पापु-१४",
+        "portal_code": "202611301527223128",
+        "verification": "identifier repeated by My Maharashtra and Katta News; original signed PDF still not directly retrieved"
+      }
     },
     "research_scan": {
       "checked_at_local": "2026-12-01T19:23:15+05:30",
@@ -98,7 +107,7 @@
       "repository": "ravigurnani91-alt/vridhi_ai_growth",
       "approved_branch": "foundation/vridhi-umbrella",
       "latest_public_site_source_commit": "d0c4e5d6647ab09ff6ce1c9d5d7c25a09ea91b99",
-      "queue_maintenance_commit": "d0ea44b0497b0e9b975bec6790cd137641287451",
+      "queue_maintenance_commit": "fa2e42cfead084ef518f4ff3cab7d720a864ddcf",
       "queue_item_path": ".github/editorial-ops/queue/maharashtra-potable-water-restrictions-2026-12-01.md",
       "article_index_count": 28,
       "main_or_backups_modified": false
@@ -168,14 +177,15 @@
       ]
     },
     "technical_audit": {
-      "latest_pages_workflow_run_id": 46553972976,
-      "latest_pages_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46553972976",
-      "latest_pages_workflow_status": "build_success_and_deploy_success",
-      "latest_pages_deployment_commit": "d0c4e5d6647ab09ff6ce1c9d5d7c25a09ea91b99",
+      "latest_pages_workflow_run_id": 46661898416,
+      "latest_pages_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46661898416",
+      "latest_pages_workflow_status": "build_success_and_deploy_success_for_log_and_queue_commit_088990069f919e050026d5703307b9083678c1a7",
+      "latest_pages_deployment_commit": "088990069f919e050026d5703307b9083678c1a7",
       "public_journal_check": "available web reader returned an older 27 November Journal snapshot despite successful later Pages deployments",
       "public_article_route_check": "direct article route was inaccessible to the available public reader",
       "live_rendering_status": "inconclusive; do not claim independently verified live article content",
-      "no_new_public_content_deployed_this_run": true
+      "no_new_public_content_deployed_this_run": true,
+      "latest_pages_deployment_completed_at_utc": "2026-12-01T13:57:56Z"
     }
   },
   "previous_publications": [
