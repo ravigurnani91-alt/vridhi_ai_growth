@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:58:30Z",
+  "last_updated": "2026-12-01T14:00:00Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
@@ -13,14 +13,21 @@
     "article_commit_created_at_utc": "2026-11-30T04:53:58Z",
     "deployment_commit": "2a1e220a49ab7a9a5b5e55888eeeda0fe08c21fa",
     "deployment_completed_at": "2026-11-30T04:54:55Z",
-    "deployment_status": "github_pages_build_and_deploy_success; public_journal_reader_returned_stale_27_november_snapshot; direct_article_route_check_inconclusive",
+    "deployment_status": "github_pages_build_and_deploy_success; public Journal listing and canonical article route verified on 2026-12-01",
     "deployment_verification_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
     "deployment_workflow_run_id": 46356143045,
-    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46356143045"
+    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46356143045",
+    "public_content_verification": {
+      "checked_date": "2026-12-01",
+      "journal_url": "https://vridhi.ink/journal/",
+      "journal_listing_status": "verified_live; article appears in From the Journal dated 30 November 2026",
+      "canonical_article_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
+      "canonical_article_status": "verified_live; headline, 30 November publication date, direct answer, Army source links and five credited documentary image placements rendered in public reader"
+    }
   },
   "current_run": {
-    "checked_at": "2026-12-01T13:58:30Z",
-    "checked_at_local": "2026-12-01T19:28:30+05:30",
+    "checked_at": "2026-12-01T14:00:00Z",
+    "checked_at_local": "2026-12-01T19:30:00+05:30",
     "elapsed_since_latest_article_deployment": "32h 58m 20s",
     "publication_gate": "held_less_than_48h_since_latest_article_deployment",
     "earliest_48h_threshold": "2026-12-02T04:54:55Z",
@@ -177,15 +184,15 @@
       ]
     },
     "technical_audit": {
-      "latest_pages_workflow_run_id": 46661898416,
-      "latest_pages_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46661898416",
-      "latest_pages_workflow_status": "build_success_and_deploy_success_for_log_and_queue_commit_088990069f919e050026d5703307b9083678c1a7",
-      "latest_pages_deployment_commit": "088990069f919e050026d5703307b9083678c1a7",
-      "public_journal_check": "available web reader returned an older 27 November Journal snapshot despite successful later Pages deployments",
-      "public_article_route_check": "direct article route was inaccessible to the available public reader",
-      "live_rendering_status": "inconclusive; do not claim independently verified live article content",
+      "latest_pages_workflow_run_id": 46662152501,
+      "latest_pages_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46662152501",
+      "latest_pages_workflow_status": "build_success_and_deploy_success",
+      "latest_pages_deployment_commit": "0e6aa55eebe203c14d86eceff15635f33cb4cf72",
+      "public_journal_check": "verified_live_on_2026-12-01; Journal lists the 30 November soldier field-shower article under From the Journal",
+      "public_article_route_check": "verified_live_on_2026-12-01; public reader opened canonical route and rendered title, date, answer, sources and five credited documentary image placements",
+      "live_rendering_status": "verified_live_for_latest_article_and_journal_listing",
       "no_new_public_content_deployed_this_run": true,
-      "latest_pages_deployment_completed_at_utc": "2026-12-01T13:57:56Z"
+      "latest_pages_deployment_completed_at_utc": "2026-12-01T13:59:29Z"
     }
   },
   "previous_publications": [
