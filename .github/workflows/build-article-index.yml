@@ -7,8 +7,10 @@ on:
     paths:
       - "journal/**/index.html"
       - "originals/**/index.html"
+      - "discover/**/index.html"
+      - "earth/**/index.html"
       - "articles.json"
-      - ".github/scripts/build_article_index.py"
+      - "scripts/build_article_index.py"
       - ".github/workflows/build-article-index.yml"
   workflow_dispatch:
 
