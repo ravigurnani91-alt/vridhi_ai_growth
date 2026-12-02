@@ -1,31 +1,88 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T13:53:15Z",
+  "last_updated": "2026-12-02T14:15:40Z",
   "timezone": "Asia/Kolkata",
   "branch": "foundation/vridhi-umbrella",
   "latest_successful_publication": {
-    "title": "Do Male and Female Soldiers Shower Together? The Field Reality Is More Complicated",
-    "canonical_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
-    "publication_metadata_date": "2026-11-30",
-    "publication_timestamp_local": "2026-11-30T10:24:55+05:30",
-    "publication_timestamp_basis": "Completion of the first successful GitHub Pages build and deploy containing the article; the public page's rendered content could not be independently confirmed.",
-    "article_commit": "1f446d8daff8f76674d277af82d03e3635554b1a",
-    "article_commit_created_at_utc": "2026-11-30T04:53:58Z",
-    "deployment_commit": "2a1e220a49ab7a9a5b5e55888eeeda0fe08c21fa",
-    "deployment_completed_at": "2026-11-30T04:54:55Z",
-    "deployment_status": "github_pages_build_and_deploy_success; public Journal listing and canonical article route verified on 2026-12-01",
-    "deployment_verification_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
-    "deployment_workflow_run_id": 46356143045,
-    "deployment_workflow_url": "https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46356143045",
-    "public_content_verification": {
-      "checked_date": "2026-12-01",
-      "journal_url": "https://vridhi.ink/journal/",
-      "journal_listing_status": "verified_live; article appears in From the Journal dated 30 November 2026",
-      "canonical_article_url": "https://vridhi.ink/journal/do-male-female-soldiers-shower-together-field/",
-      "canonical_article_status": "verified_live; headline, 30 November publication date, direct answer, Army source links and five credited documentary image placements rendered in public reader"
-    }
+    "title": "The Same Dream: Two NEET Aspirants, Two Different Futures",
+    "canonical_url": "https://vridhi.ink/originals/the-same-dream-two-neet-aspirants-two-futures/",
+    "publication_metadata_date": "2026-12-02",
+    "publication_timestamp_local": "2026-12-02T18:20:49+05:30",
+    "article_commit": "173c244f5bfe4464d74d2ca40385b16520ef5716",
+    "deployment_commit": "afaccd3728f27cdd47be11feebda0480797e9064",
+    "deployment_completed_at": "2026-12-02T12:50:49Z",
+    "deployment_workflow_run_id": 46885106849,
+    "deployment_status": "GitHub Pages build and deploy succeeded; direct canonical-route HTTP verification unavailable in this run",
+    "canonical_route": "https://vridhi.ink/originals/the-same-dream-two-neet-aspirants-two-futures/"
   },
   "current_run": {
+    "checked_at_local": "2026-12-02T19:45:40+05:30",
+    "elapsed_since_latest_publication": "1h 24m 51s",
+    "publication_gate": "hold_less_than_48h",
+    "earliest_48h_threshold_local": "2026-12-04T18:20:49+05:30",
+    "new_article_published": false,
+    "social_campaign_created": false,
+    "strongest_candidate": "India’s Kharif Estimate Is Above Average. The Rainfall Map Tells a Harder Story.",
+    "draft_file": ".github/editorial-ops/queue/india-kharif-estimate-uneven-monsoon-2026-12-02.md",
+    "visual_asset_file": ".github/editorial-ops/queue/assets/india-kharif-2026-rainfall-regional-graphic.svg",
+    "draft_commit": "1d160b1ebc68b5deab97f80b6502a376922cda3c",
+    "draft_status": "complete; held by cadence gate; not public",
+    "sources": [
+      "https://www.imdpune.gov.in/latestnews/features_9_2026.pdf",
+      "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342093&lang=2&reg=48",
+      "https://www.downtoearth.org.in/amp/story/agriculture/kharif-foodgrain-production-projected-to-fall-29-million-tonnes-short-of-target",
+      "https://www.reuters.com/business/environment/unfavourable-weather-sows-uncertainty-indias-farmers-economic-growth-2026-12-01/"
+    ],
+    "verification_gaps": [
+      "First advance crop estimates remain preliminary pending crop-cutting data.",
+      "Refresh rabi sowing and reservoir data before publication.",
+      "Confirm the September kharif target from a primary government document if available.",
+      "Keep the Reuters farmer example attributed and individual."
+    ],
+    "public_route_check": "GitHub Pages deploy succeeded; direct route fetch unavailable due external access/DNS issue.",
+    "homepage_visual_qa": "failed: one missing featured visual on mobile and desktop; 13/13 images loaded; zero broken images; two console errors.",
+    "next_cycle_fixes": [
+      "Add The Same Dream to the shared Journal feed.",
+      "Add valid og:image and twitter:image to the NEET story.",
+      "Replace the generic Unsplash study-group image with a rights-cleared Indian-context visual or clearly labelled illustration.",
+      "Investigate the missing homepage featured visual and console errors."
+    ],
+    "social": {
+      "connected": [
+        "facebook",
+        "instagram",
+        "linkedin",
+        "youtube"
+      ],
+      "new_posts_created": false,
+      "youtube": "not eligible without a finished video",
+      "existing_instagram_queue": "Dec 3–6 Kashmir-series posts remain scheduled"
+    },
+    "branch": "foundation/vridhi-umbrella",
+    "main_or_backups_modified": false
+  },
+  "previous_publications": [
+    {
+      "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
+      "canonical_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
+      "publication_metadata_date": "2026-11-27",
+      "publication_timestamp_local": "2026-11-27T19:38:00+05:30",
+      "status": "published_in_previous_cycle; retained in Journal and article index"
+    },
+    {
+      "title": "Kathmandu, Beyond the Postcards",
+      "canonical_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/",
+      "publication_metadata_date": "2026-11-23",
+      "article_commit": "f7d643e5a2eb5ae6e0c4d3beeafec488af795851",
+      "article_commit_created_at_utc": "2026-11-23T11:35:15Z",
+      "article_commit_created_at_local": "2026-11-23T17:05:15+05:30",
+      "deployment_commit": null,
+      "deployment_completed_at": null,
+      "deployment_status": "public_collection_and_explore_listing_verified_live_on_2026-11-24; exact_first_deployment_time_not_retrieved",
+      "deployment_verification_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/"
+    }
+  ],
+  "previous_run_summary": {
     "checked_at": "2026-12-01T13:53:15Z",
     "checked_at_local": "2026-12-01T19:23:15+05:30",
     "elapsed_since_latest_article_deployment": "32h 58m 20s",
@@ -193,178 +250,6 @@
       "live_rendering_status": "verified_live_for_latest_article_and_journal_listing",
       "no_new_public_content_deployed_this_run": true,
       "latest_pages_deployment_completed_at_utc": "2026-12-01T13:59:29Z"
-    }
-  },
-  "previous_publications": [
-    {
-      "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
-      "canonical_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
-      "publication_metadata_date": "2026-11-27",
-      "publication_timestamp_local": "2026-11-27T19:38:00+05:30",
-      "status": "published_in_previous_cycle; retained in Journal and article index"
-    },
-    {
-      "title": "Kathmandu, Beyond the Postcards",
-      "canonical_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/",
-      "publication_metadata_date": "2026-11-23",
-      "article_commit": "f7d643e5a2eb5ae6e0c4d3beeafec488af795851",
-      "article_commit_created_at_utc": "2026-11-23T11:35:15Z",
-      "article_commit_created_at_local": "2026-11-23T17:05:15+05:30",
-      "deployment_commit": null,
-      "deployment_completed_at": null,
-      "deployment_status": "public_collection_and_explore_listing_verified_live_on_2026-11-24; exact_first_deployment_time_not_retrieved",
-      "deployment_verification_url": "https://vridhi.ink/explore/kathmandu-beyond-the-postcards/"
-    }
-  ],
-  "previous_run_summary": {
-    "checked_at": "2026-11-24T13:43:38Z",
-    "checked_at_local": "2026-11-24T19:13:38+05:30",
-    "elapsed_since_latest_article_commit": "26h 8m 23s",
-    "publication_gate": "held_less_than_48_hours",
-    "earliest_48h_threshold": "2026-11-25T11:35:15Z",
-    "earliest_48h_threshold_local": "2026-11-25T17:05:15+05:30",
-    "next_scheduled_check": "2026-11-25T19:00:00+05:30",
-    "new_article_published": false,
-    "social_campaign_created": false,
-    "branch_audit": {
-      "approved_branch_exists": true,
-      "commits_after_latest_article_commit": 6,
-      "changes_after_latest_article_commit": "Kathmandu guide refinements and live-source feed refresh; no newer article-publication files identified in the branch comparison",
-      "main_or_backups_modified": false
-    },
-    "strongest_candidate": {
-      "headline": "COP31 ends without an overarching climate pact. What did countries agree—and what remains unresolved?",
-      "proposed_url": "https://vridhi.ink/journal/cop31-ends-without-overarching-climate-deal/",
-      "desk": "India & World Briefs",
-      "fact_gate": "passed_for_narrow_outcome",
-      "publication_status": "verified_draft_updated_and_queued; held_less_than_48_hours",
-      "draft_path": ".github/editorial-ops/queue/cop31-ends-without-overarching-climate-deal.md",
-      "draft_update_commit": "e1f9fb77969e146d5979f40601041b878ed2561b",
-      "word_count": 491,
-      "verification_gaps": [
-        "No attributable post-summit Indian government response was located; India's 10 November opening statement is explicitly labelled as its opening position.",
-        "Do not describe COP31 as having produced no agreements: the UNFCCC confirms progress on just transition, climate finance, adaptation and electrification while the presidency-led cover decision was not agreed.",
-        "A detailed item-by-item audit of all 46 decisions mentioned by Turkey's President is not complete; the draft uses the UNFCCC's official closing summary for specific outcomes."
-      ],
-      "source_urls": [
-        "https://unfccc.int/news/cop31-delivers-progress-that-advances-implementation-of-the-paris-agreement-but-stalls-on-range-of",
-        "https://www.reuters.com/sustainability/cop/cop31-climate-talks-close-final-deal-says-summit-president-2026-11-21/",
-        "https://www.reuters.com/sustainability/cop/turkeys-erdogan-says-cop31-laid-groundwork-for-more-climate-talks-despite-lack-deal-2026-11-23/",
-        "https://apnews.com/article/f6e36c4caf13ec6fed57c9f077cbd067",
-        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334571&lang=1&reg=3"
-      ],
-      "draft_revision": "Updated against the UNFCCC's official 23 November closing summary; trimmed to the 250–500-word brief standard including metadata and source list."
-    },
-    "monitoring_candidates": [
-      {
-        "headline": "Udaipur's Balicha dumping yard: fire reports, legacy waste and the 2026 dumpsite rules",
-        "desk": "Earth",
-        "status": "monitoring_only",
-        "why_it_matters": "Local residents have reported smoke and protests; a 2023 NGT-linked inspection documented legacy waste and segregation issues; the 2026 rules set out dumpsite fire-prevention duties.",
-        "verification_gaps": [
-          "No current official Udaipur Municipal Corporation or Rajasthan State Pollution Control Board status report for the October-November 2026 fire was located.",
-          "Local reports' AQI, water-use, active-fire and affected-household figures need underlying official records or independently validated measurements.",
-          "No response from the municipal corporation or pollution control board was located for this run."
-        ],
-        "source_urls": [
-          "https://udaipurmirror.com/udaipur-news/udaipur-balicha-dumping-yard-fire-water-consumption-investigation/",
-          "https://udaipurmirror.com/udaipur-news/udaipur-balicha-dumping-yard-smoke-crisis-mayor-confronted/",
-          "https://stvnewsrajasthan.com/udaipur-balicha-dumping-yard-protest-smoke-smell/",
-          "https://www.swm.cpcb.gov.in/"
-        ]
-      },
-      {
-        "headline": "Supreme Court's Yamuna order shifts attention from infrastructure announcements to measurable accountability",
-        "desk": "Earth / India & World Briefs",
-        "status": "research_ready_monitoring",
-        "why_it_matters": "The 4 November 2026 Supreme Court order directs CPCB to track river and drain water quality at state, UT and district boundaries, proposes penalties for deterioration, and requires live plant data and surprise sampling.",
-        "verification_gaps": [
-          "The CPCB's proposed penalty formula and subsequent compliance data were not located in this run.",
-          "The matter is listed for 13 January 2027; any intervening order should be checked before publication."
-        ],
-        "source_urls": [
-          "https://api.sci.gov.in/supremecourt/2022/34600/34600_2022_9_301_76011_Order_04-Nov-2026.pdf",
-          "https://indianexpress.com/article/legal-news/supreme-court-yamuna-pollution-order-10965723/lite/",
-          "https://www.hindustantimes.com/india-news/pollution-in-yamuna-increased-despite-huge-expenditure-on-cleaning-supreme-court-101794832111722-amp.html",
-          "https://www.downtoearth.org.in/waste/daily-court-digest-major-environment-orders-november-18-2026"
-        ]
-      },
-      {
-        "headline": "A 150-kilometre sea channel and a deep genetic divide in Andaman and Nicobar's climbing palm",
-        "desk": "Discover / Earth / Science",
-        "status": "strong_evergreen_candidate; research lead verified against peer-reviewed study",
-        "why_it_matters": "A peer-reviewed Journal of Biogeography study of Korthalsia laciniosa sampled 13 populations using nuclear and chloroplast microsatellite markers. It found deep genetic divergence between the Andaman and Nicobar groups and identified distinct Nicobar and Little Andaman populations as conservation priorities.",
-        "verification_gaps": [
-          "Mongabay India's 24 November feature page was not accessible to the crawler; its listing and title are visible on the publisher's homepage.",
-          "The underlying peer-reviewed study was first published on 8 August 2026, so the article should be framed as a newly surfaced story about existing research, not a new scientific discovery announced on 24 November.",
-          "A full draft should explain that the genetic patterns reflect both Last Glacial Maximum history and present-day isolation; avoid reducing the result to the Ten Degree Channel alone."
-        ],
-        "source_urls": [
-          "https://india.mongabay.com/2026/11/a-climbing-palms-genetics-reveals-evolutionary-secrets/",
-          "https://onlinelibrary.wiley.com/doi/full/10.1111/jbi.70326"
-        ]
-      }
-    ],
-    "metricool": {
-      "brand_id": 8031691,
-      "timezone": "Asia/Calcutta",
-      "scheduled_posts_found_for_2026_11_24_to_2026_11_27": 0,
-      "networks": {
-        "linkedin": {
-          "identifier_present": true,
-          "identifier": "urn:li:organization:144129953",
-          "status": "not_scheduled",
-          "reason": "48-hour publication gate"
-        },
-        "youtube": {
-          "identifier_present": true,
-          "identifier": "UCA_5tIT2NLC1st8cbwR20Ew",
-          "status": "not_scheduled",
-          "reason": "No finished video asset; article or thumbnail alone is not a video"
-        },
-        "facebook": {
-          "identifier_present": true,
-          "identifier": "123790704038305",
-          "status": "not_scheduled",
-          "reason": "48-hour publication gate; connection exposed in current brand settings"
-        },
-        "instagram": {
-          "identifier_present": true,
-          "identifier": "inowbitdotcom",
-          "status": "not_scheduled",
-          "reason": "48-hour publication gate; verify that this is the intended Vridhi account before future publishing; image or video asset required"
-        },
-        "x": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        },
-        "threads": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        },
-        "pinterest": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        },
-        "tiktok": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        },
-        "bluesky": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        },
-        "google_business_profile": {
-          "identifier_present": false,
-          "status": "not_connected_in_current_brand_settings"
-        }
-      }
-    },
-    "technical_audit": {
-      "ga4": "gtag.js measurement ID G-KP51276K9G is directly installed in homepage and Journal HTML",
-      "google_tag_manager": "GTM container not detected in homepage or Journal HTML; GA4 is not yet managed through GTM",
-      "publication_log": "Previously stale after 22 November; updated in this run",
-      "public_deployment": "Homepage, Explore listing and Kathmandu collection verified live; exact first deployment timestamp unavailable"
     }
   },
   "latest_monitoring_check": {
