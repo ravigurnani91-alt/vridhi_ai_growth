@@ -59,7 +59,10 @@
       "existing_instagram_queue": "Dec 3–6 Kashmir-series posts remain scheduled"
     },
     "branch": "foundation/vridhi-umbrella",
-    "main_or_backups_modified": false
+    "main_or_backups_modified": false,
+    "queue_deployment_workflow_run_id": 46902388300,
+    "queue_deployment_status": "success; hidden editorial queue only; no public article content changed",
+    "queue_log_commit": "db557be39e90df5725eecca0fe9ea237e4170506"
   },
   "previous_publications": [
     {
@@ -376,5 +379,9 @@
       "new_social_campaign_created_this_check": false,
       "next_action": "Complete primary-paper review for Gondwana candidate and obtain original WRD data for Udaipur; do not publish before the next eligible 48-hour check."
     }
+  },
+  "branch_audit": {
+    "queue_maintenance_commit": "1d160b1ebc68b5deab97f80b6502a376922cda3c",
+    "publication_log_commit": "db557be39e90df5725eecca0fe9ea237e4170506"
   }
 }
