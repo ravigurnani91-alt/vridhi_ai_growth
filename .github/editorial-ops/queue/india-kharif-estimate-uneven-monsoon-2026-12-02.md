@@ -116,3 +116,20 @@ Read the full Vridhi explainer via the link in bio.
 #Vridhi #India #Monsoon #Agriculture #Earth
 
 **Instagram image alt text:** Original Vridhi data graphic showing the 2026 southwest monsoon’s 87% all-India rainfall figure and regional rainfall percentages for Northwest India, Central India, East and Northeast India, and the South Peninsula.
+
+
+---
+
+## Research log update — 3 December 2026, 7:06 PM IST
+
+**Cadence check:** The latest successful public Pages deployment remains run [46885106849](https://github.com/ravigurnani91-alt/vridhi_ai_growth/actions/runs/46885106849), branch `foundation/vridhi-umbrella`, commit `afaccd3728f27cdd47be11feebda0480797e9064`. GitHub records the run completed successfully at 12:50:49 UTC on 2 December (18:20:49 IST). At this check, 24 hours 45 minutes 53 seconds have elapsed. The 48-hour threshold is 4 December 2026 at 18:20:49 IST. No new article or campaign is eligible today.
+
+**Fresh source scan:** IMD's 3 December 2026, 12:30 IST press release reports heavy rainfall in parts of Tamil Nadu, Puducherry and Karaikal, dense fog in isolated parts of Punjab, western Uttar Pradesh and Meghalaya, and forecasts further weather impacts through 6 December. This is a current weather update, not a revision of the June–September monsoon season totals. Source: https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2003-12-2026.pdf
+
+**Rabi/reservoir cross-check:** Fresh secondary reporting dated 1–2 December describes rabi sowing still behind the previous year, with different cut-off dates and different totals across reports. A current primary Ministry weekly bulletin for the same reporting cut-off was not located in this scan. The CWC reservoir bulletin's latest directly dated observations also could not be confirmed from a primary CWC page. These numbers are therefore **not added** to the article. Recheck the original Agriculture Ministry weekly progress release and CWC bulletin before any publication; do not combine totals with different dates or datasets.
+
+**Editorial decision:** Keep the draft held. The current source trail still supports the main monsoon/crop-estimate contrast, but the final pre-publication check must verify that all crop estimates remain the latest available and must explicitly distinguish preliminary estimates, seasonal targets and measured outcomes.
+
+**Public site:** No article, Journal listing, sitemap or public page was changed in this run. Public HTML retrieval of the latest NEET story could not be independently completed; successful GitHub Pages workflow status is not treated as proof that every public URL renders correctly.
+
+**Metricool check:** Brand `Vridhi.ink` currently exposes Facebook, Instagram, LinkedIn and YouTube connections. Instagram's 3 December Kashmir post is marked published; the 4–10 December Kashmir-series posts are scheduled. No new Kharif social campaign was created. LinkedIn and YouTube have no Kharif campaign scheduled; YouTube remains ineligible without a finished video asset.
