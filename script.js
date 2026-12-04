@@ -565,7 +565,7 @@ loadVridhiBreakingTicker();
       item.append(label,title);rail.appendChild(item);
     });
     root.append(leadCard,sideWrap,rail);
-  }).catch(()=>{root.textContent='Stories are temporarily unavailable.';});
+  }).catch(()=>{if(!root.children.length)root.textContent='Stories are temporarily unavailable.';});
 })();
 
 // Homepage feed: one central index, newest first, deduplicated, filterable by Vridhi division.
@@ -759,7 +759,7 @@ loadVridhiBreakingTicker();
       render();
     })
     .catch(() => {
-      grid.textContent = 'Stories are temporarily unavailable. Please try again shortly.';
+      if (!grid.children.length) grid.textContent = 'Stories are temporarily unavailable. Please try again shortly.';
     });
 })();
 
