@@ -66,3 +66,8 @@ https://vridhi.ink/sitemap.xml
 ## Current implementation note
 
 Vridhi is an evolving static website. A page's presence in this guide does not imply that a complete article library, live data feed, automated publishing system or all planned features are already operational.
+
+
+## Recent international analysis
+
+- Is India Becoming America's New Screen Enemy? Trinity, Hollywood and Geopolitics: https://vridhi.ink/journal/india-america-hollywood-geopolitical-image/ — a fact-led analysis of Netflix's fictional India–US naval storyline, the real INS Guldar's history, the 2018 Quantico controversy, the 2025 deportation debate and research on enemy images in American action cinema. It distinguishes documented facts, fiction and analysis, and does not claim evidence of a coordinated anti-India campaign.
