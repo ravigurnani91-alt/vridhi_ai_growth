@@ -1,0 +1,55 @@
+name: Vridhi Gemini Editorial Desk
+
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "What should Gemini do?"
+        required: true
+        type: choice
+        options:
+          - research
+          - pitch
+          - draft
+          - critique
+        default: research
+      topic:
+        description: "Story topic or working headline"
+        required: true
+        type: string
+      editorial_direction:
+        description: "Your editorial thesis or specific instructions"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vridhi-gemini-editorial
+  cancel-in-progress: false
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out Vridhi publishing branch
+        uses: actions/checkout@v4
+        with:
+          ref: foundation/vridhi-umbrella
+      - name: Run Gemini editorial task
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+          TASK: ${{ inputs.task }}
+          TOPIC: ${{ inputs.topic }}
+          EDITORIAL_DIRECTION: ${{ inputs.editorial_direction }}
+        run: python3 scripts/gemini_editorial.py
+      - name: Save Gemini output as downloadable artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vridhi-gemini-${{ inputs.task }}-${{ github.run_number }}
+          path: gemini-editorial-output.md
+          if-no-files-found: error
+          retention-days: 14
