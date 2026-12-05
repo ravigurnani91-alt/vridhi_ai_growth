@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "articles": [
+    {
+      "title": "Is India Becoming America's New Screen Enemy? Trinity, Hollywood and Geopolitics",
+      "description": "Netflix's Trinity depicts India in a fictional naval conflict with the US. Vridhi examines the INS Guldar fact-check, Quantico, deportation policy and how screen narratives shape perceptions.",
+      "image": "https://vridhi.ink/assets/india-screen-geopolitics-hero.svg",
+      "published": "2026-12-05",
+      "modified": "2026-12-05",
+      "url": "journal/india-america-hollywood-geopolitical-image/",
+      "section": "Global Affairs",
+      "topic": "Hollywood portrayal of India",
+      "imageAlt": "Original Vridhi illustration combining a cinema frame, world map, ocean and submarine silhouette to represent entertainment and geopolitics."
+    },
     {
       "title": "India’s Kharif Estimate Is Above Its Five-Year Average. The Rainfall Map Tells a Harder Story",
       "description": "India’s first 2026–27 kharif estimate is above its five-year average, but the 2026 monsoon was uneven. Here is what the crop and rainfall figures really show.",
