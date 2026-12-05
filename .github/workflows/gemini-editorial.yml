@@ -50,7 +50,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           TASK: ${{ inputs.task || 'research' }}
-          TOPIC: ${{ inputs.topic || 'How American Entertainment Shapes the World\'s Image of India' }}
+          TOPIC: ${{ inputs.topic || "How American Entertainment Shapes the World's Image of India" }}
           EDITORIAL_DIRECTION: ${{ inputs.editorial_direction || 'Build a rigorous, evidence-led dossier with a strong independent Indian editorial perspective. No unsupported claims.' }}
         run: python3 scripts/gemini_editorial.py
       - name: Sync output into Vridhi repository
