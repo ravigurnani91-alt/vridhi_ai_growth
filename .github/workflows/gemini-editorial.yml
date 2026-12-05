@@ -41,7 +41,7 @@ jobs:
       - name: Run Gemini editorial task
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           TASK: ${{ inputs.task }}
           TOPIC: ${{ inputs.topic }}
           EDITORIAL_DIRECTION: ${{ inputs.editorial_direction }}
