@@ -17,13 +17,19 @@ on:
         description: "Story topic or working headline"
         required: true
         type: string
+        default: "How American Entertainment Shapes the World's Image of India"
       editorial_direction:
         description: "Your editorial thesis or specific instructions"
         required: false
         type: string
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/gemini-editorial.yml"
+      - "scripts/gemini_editorial.py"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: vridhi-gemini-editorial
@@ -38,18 +44,33 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: foundation/vridhi-umbrella
+          fetch-depth: 0
       - name: Run Gemini editorial task
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-          TASK: ${{ inputs.task }}
-          TOPIC: ${{ inputs.topic }}
-          EDITORIAL_DIRECTION: ${{ inputs.editorial_direction }}
+          TASK: ${{ inputs.task || 'research' }}
+          TOPIC: ${{ inputs.topic || 'How American Entertainment Shapes the World\'s Image of India' }}
+          EDITORIAL_DIRECTION: ${{ inputs.editorial_direction || 'Build a rigorous, evidence-led dossier with a strong independent Indian editorial perspective. No unsupported claims.' }}
         run: python3 scripts/gemini_editorial.py
-      - name: Save Gemini output as downloadable artifact
+      - name: Sync output into Vridhi repository
+        env:
+          TASK: ${{ inputs.task || 'research' }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set -e
+          mkdir -p editorial/research/runs
+          cp gemini-editorial-output.md "editorial/research/runs/run-${RUN_NUMBER}-${TASK}.md"
+          cp gemini-editorial-output.md editorial/research/latest.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add editorial/research/latest.md "editorial/research/runs/run-${RUN_NUMBER}-${TASK}.md"
+          git commit -m "Add Gemini ${TASK} research output (run ${RUN_NUMBER})"
+          git push origin HEAD:foundation/vridhi-umbrella
+      - name: Save a downloadable backup artifact
         uses: actions/upload-artifact@v4
         with:
-          name: vridhi-gemini-${{ inputs.task }}-${{ github.run_number }}
+          name: vridhi-gemini-${{ inputs.task || 'research' }}-${{ github.run_number }}
           path: gemini-editorial-output.md
           if-no-files-found: error
           retention-days: 14
