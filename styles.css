@@ -361,3 +361,10 @@
 .headline-strip-items a{display:inline-block;padding:0 17px;border-right:1px solid #d3d2c9;color:#283c32;text-decoration:none;font:600 11px Georgia,serif}
 .headline-strip-items a:hover{color:#bd6247}
 @media(max-width:650px){.homepage-headline-strip{margin-bottom:14px}.homepage-headline-strip>strong{padding:0 10px}.headline-strip-items a{padding:0 12px;font-size:10px}}
+
+
+/* Front-page visual corrections: preserve full lead artwork and remove letter placeholders. */
+.front-lead .front-story-visual{height:auto;aspect-ratio:16/9}
+.front-visual-mark{display:none}
+.front-story-visual.has-image img{object-fit:cover;object-position:center}
+@media(max-width:650px){.front-lead .front-story-visual{height:auto;aspect-ratio:16/9}}
