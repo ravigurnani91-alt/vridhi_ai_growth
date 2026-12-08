@@ -1,0 +1,63 @@
+name: Ensure GA4 tag on every page
+
+on:
+  push:
+    branches: [foundation/vridhi-umbrella]
+    paths: ['**.html']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ensure-ga4
+  cancel-in-progress: false
+
+jobs:
+  ga4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: foundation/vridhi-umbrella
+
+      - name: Add the GA4 tag to any page that lacks it
+        run: |
+          python3 - <<'PY'
+          import os, re
+          ID = 'G-KP51276K9G'
+          snip = (
+              '<!-- Google tag (GA4) -->\n'
+              '<script async src="https://www.googletagmanager.com/gtag/js?id=' + ID + '"></script>\n'
+              "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+              "gtag('js',new Date());gtag('config','" + ID + "');</script>\n"
+          )
+          fixed = []
+          for root, dirs, files in os.walk('.'):
+              dirs[:] = [d for d in dirs if d not in ('.git', 'node_modules', 'app', '.github')]
+              for f in files:
+                  if not f.endswith('.html'):
+                      continue
+                  p = os.path.join(root, f)
+                  s = open(p, encoding='utf-8').read()
+                  if ID in s:
+                      continue
+                  m = re.search(r'<head[^>]*>', s, re.I)
+                  if not m:
+                      continue
+                  open(p, 'w', encoding='utf-8').write(s[:m.end()] + '\n' + snip + s[m.end():])
+                  fixed.append(p)
+          print('Added GA4 tag to', len(fixed), 'pages:', fixed)
+          PY
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Add missing GA4 tag to new pages"
+            git push
+          else
+            echo "All pages already tagged."
+          fi
