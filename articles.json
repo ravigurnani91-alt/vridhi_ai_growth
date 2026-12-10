@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated": "2026-12-08",
+  "version": 4,
+  "updated": "2026-12-10",
   "articles": [
     {
       "title": "Why Does Delhi's Air Get So Bad in Winter? What the Data Shows",
@@ -11,7 +11,62 @@
       "url": "journal/why-delhi-air-gets-toxic-in-winter/",
       "section": "Earth",
       "topic": "Delhi air pollution",
-      "imageAlt": "Why Does Delhi's Air Get So Bad in Winter? What the Data Shows"
+      "imageAlt": "Diagram comparing a normal day, when air mixes upward, with a winter inversion that traps pollution near the ground."
+    },
+    {
+      "title": "India's AQI Explained: What Poor, Very Poor and Severe Actually Mean",
+      "description": "How India's National AQI works: the six CPCB bands, why the worst pollutant sets the number, why apps disagree, and how the bands compare with WHO and Indian standards.",
+      "image": "https://vridhi.ink/assets/india-aqi-bands-explained.png",
+      "published": "2026-12-08",
+      "modified": "2026-12-08",
+      "url": "journal/india-aqi-explained-poor-very-poor-severe/",
+      "section": "Earth",
+      "topic": "India AQI",
+      "imageAlt": "Bar chart of the six CPCB AQI categories from Good (0-50) to Severe (401-500), with the PM2.5 24-hour concentration range that sets each band."
+    },
+    {
+      "title": "Western Disturbances Explained: The System Behind North India's Winter Rain and Snow",
+      "description": "What western disturbances are, why they matter for Himalayan snow, rabi crops and winter fog, and what IMD's December 2026 outlook says about a strong El Niño winter.",
+      "image": "https://vridhi.ink/assets/western-disturbance-schematic.png",
+      "published": "2026-12-08",
+      "modified": "2026-12-08",
+      "url": "journal/western-disturbances-explained-india-winter-rain-snow/",
+      "section": "Discover",
+      "topic": "western disturbance",
+      "imageAlt": "Schematic flow from the subtropical jet stream to a western disturbance, then to snow in the western Himalaya and rain, fog and cold waves on the northwest plains."
+    },
+    {
+      "title": "Geminids 2026 from India: When to Look, Where to Go and What to Bring",
+      "description": "The Geminid meteor shower peaks on the night of 13-14 December 2026 under a thin crescent Moon. Timing in IST, what to expect, how to watch and what to pack.",
+      "image": "https://vridhi.ink/assets/geminids-2026-sky-guide.png",
+      "published": "2026-12-08",
+      "modified": "2026-12-08",
+      "url": "journal/geminids-2026-how-to-watch-from-india/",
+      "section": "Experiences",
+      "topic": "Geminids 2026",
+      "imageAlt": "Night-sky illustration with meteor trails radiating from the Geminid radiant near Castor, beside key facts about the 13-14 December 2026 peak."
+    },
+    {
+      "title": "Hanle Dark Sky Reserve: How to Plan a Stargazing Trip in Ladakh",
+      "description": "India's first dark sky reserve at Hanle, Ladakh: how to get there from Leh, what the observatory allows, who runs sky-watching sessions, and what to confirm before you go.",
+      "image": "https://vridhi.ink/assets/hanle-dark-sky-reserve-route.png",
+      "published": "2026-12-08",
+      "modified": "2026-12-08",
+      "url": "journal/hanle-dark-sky-reserve-ladakh-stargazing-guide/",
+      "section": "Experiences",
+      "topic": "Hanle Dark Sky Reserve",
+      "imageAlt": "Night-sky illustration of Himalayan ridges with a dashed route from Leh to Hanle, about 270 km and six hours by road, plus key visitor facts."
+    },
+    {
+      "title": "How to Choose an Air Purifier in India: A Room-Size Guide Based on Evidence",
+      "description": "A Vridhi analysis of how to size and choose a home air purifier in India: CADR by room size in m³/h, the ozone warning, filters, noise and what claims to ignore.",
+      "image": "https://vridhi.ink/assets/air-purifier-cadr-by-room-size.png",
+      "published": "2026-12-08",
+      "modified": "2026-12-08",
+      "url": "originals/air-purifier-buying-guide-india-evidence/",
+      "section": "Originals",
+      "topic": "air purifier India",
+      "imageAlt": "Bar chart of minimum air purifier CADR by room size: about 122 cubic metres per hour for 10 square metres, rising to about 366 for 30 square metres."
     },
     {
       "title": "Is India Becoming America's New Screen Enemy? Trinity, Hollywood and Geopolitics",
@@ -22,7 +77,7 @@
       "url": "journal/india-america-hollywood-geopolitical-image/",
       "section": "Global Affairs",
       "topic": "Hollywood portrayal of India",
-      "imageAlt": "Original Vridhi illustration combining a cinema frame, world map, ocean and submarine silhouette to represent entertainment and geopolitics."
+      "imageAlt": "Original Vridhi illustration combining a film frame, world map, ocean and submarine to explore entertainment and geopolitics."
     },
     {
       "title": "India’s Kharif Estimate Is Above Its Five-Year Average. The Rainfall Map Tells a Harder Story",
@@ -43,7 +98,7 @@
       "url": "originals/the-same-dream-two-neet-aspirants-two-futures/",
       "section": "Originals",
       "topic": "Education & opportunity",
-      "imageAlt": "Students studying together; illustrative photograph for the fictional story The Same Dream"
+      "imageAlt": "Students studying together at a table, an illustrative image"
     },
     {
       "title": "Do Male and Female Soldiers Shower Together? The Field Reality Is More Complicated",
@@ -76,7 +131,7 @@
       "url": "journal/thiruparankundram-deepathoon-lamp-lit-2026/",
       "section": "India & World Briefs",
       "topic": "Thiruparankundram",
-      "imageAlt": "Thiruparankundram: Deepathoon Lamp Lit After Supreme Court Directions"
+      "imageAlt": "A long-distance view of the hilltop Dargah at Thiruparankundram, photographed in 2018; contextual image, not the 2026 ceremony"
     },
     {
       "title": "COP31 Ended Without Its Main Climate Deal. What Did Countries Still Agree On?",
@@ -131,7 +186,7 @@
       "url": "originals/history/thiruparankundram-history-timeline/",
       "section": "Originals",
       "topic": "Research",
-      "imageAlt": "Thiruparankundram: 2,000 Years on One Hill"
+      "imageAlt": "The dargah on the hilltop at Thiruparankundram, viewed from below"
     },
     {
       "title": "The Aravallis are more than hills. The Supreme Court's definition deadline is now days away.",
