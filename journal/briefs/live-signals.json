@@ -1,7 +1,295 @@
 {
-  "updated": "2026-12-10T13:50:37.016450+00:00",
+  "updated": "2026-12-11T09:00:52.877244+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
+    {
+      "title": "Irrigation can carry arsenic into rice, yet fixes stop at the tap [Commentary]",
+      "url": "https://india.mongabay.com/2026/12/irrigation-can-carry-arsenic-into-rice-yet-fixes-stop-at-the-tap-commentary/",
+      "source": "Mongabay India",
+      "category": "EARTH & DISCOVERY",
+      "published": "2026-12-11T13:46:51+00:00",
+      "summary": "In December 2024, the Union government made an important admission before the National Green Tribunal (NGT) saying that irrigation with arsenic-contaminated groundwater is the main way arsenic enters farm soil and food. It also said that rice from affected districts carries arsenic to people who live far from any contaminated well. In 2025, the NGT […]"
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T08:45:53+00:00",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing."
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "TECH & AI",
+      "published": "2026-12-11T08:25:24+00:00",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T08:12:50+00:00",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+    },
+    {
+      "title": "Take That to receive top Brits honour in Manchester",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T08:01:12+00:00",
+      "summary": "The group say they are excited to receive the honour in \"the city where it all started for us\"."
+    },
+    {
+      "title": "Sadie Frost, Nicky Whelan Wrap ‘Dead Sexy,’ a Horror Satire About ‘OnlyFans-Style Fame’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/sadie-frost-nicky-whelan-wrap-dead-sexy-onlyfans-style-fame-1236971150/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Sadie Frost and Nicky Whelan have wrapped “Dead Sexy,” a British horror film that Dreamtown Entertainment described as being about “OnlyFans-style fame, AI and an audience that has paid to see everything and still wants more.” Frost (“Bram Stoker’s Dracula”) and Whelan (“Hall Pass,” “The Wedding Ringer”) head an ensemble that also includes Jack McEvoy […]"
+    },
+    {
+      "title": "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T07:18:13+00:00",
+      "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made."
+    },
+    {
+      "title": "‘Ramayana,’ India’s $205 Million Blockbuster, to Launch JioHotstar’s Rental Service With Extended Cut",
+      "url": "https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T06:59:57+00:00",
+      "summary": "“Ramayana: Part One,” the Ranbir Kapoor-starring mythological epic that has grossed more than $205 million worldwide, will arrive on streamer JioHotstar on Dec. 17 in an extended edition, becoming the first title the Indian streamer offers as a paid rental. The deal between JioHotstar and Prime Focus Studios, the production company founded by producer Namit "
+    },
+    {
+      "title": "What GWR renationalisation means for passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T06:20:05+00:00",
+      "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?"
+    },
+    {
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-11T06:03:06+00:00",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
+    },
+    {
+      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+      "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T05:53:23+00:00",
+      "summary": "Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]"
+    },
+    {
+      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-11T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]"
+    },
+    {
+      "title": "Twin Cyclones, Opposite Spin",
+      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images."
+    },
+    {
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T04:44:15+00:00",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
+    },
+    {
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-11T04:22:31+00:00",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
+    },
+    {
+      "title": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
+      "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T04:11:10+00:00",
+      "summary": "“Grand Theft Auto VI” is now the most decorated game in the history of the Game Awards. Rockstar Games’ blockbuster won game of the year on Thursday night at the Peacock Theater in Los Angeles, capping a haul of eight trophies at the 13th annual ceremony. Combined with its two previous wins for most anticipated […]"
+    },
+    {
+      "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman",
+      "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T04:10:03+00:00",
+      "summary": "The next entry in DC’s fighting video game series “Injustice” has been revealed at the Game Awards on Thursday night. Ed Boon, creative director of developer NetherRealm Studios, took the stage to formally announce “Injustice 3,” while poking fun that the sequel had leaked online ahead of time. It will release on April 27. The […]"
+    },
+    {
+      "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+      "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T03:51:46+00:00",
+      "summary": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]"
+    },
+    {
+      "title": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
+      "url": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T03:45:00+00:00",
+      "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Justin Timberlake and Britney Spears’ romance is at the center of his the documentary, “Timberlake.” The first two episodes of the Apple TV doc, directed by Fisher Stevens, dropped on Dec. 10, and dive into the […]"
+    },
+    {
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-11T03:11:04+00:00",
+      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
+    },
+    {
+      "title": "Post Malone Developing Strategy Video Game Featuring Cybernetic Cowboys",
+      "url": "https://variety.com/2026/gaming/news/post-malone-video-game-sundown-1236971830/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T02:59:41+00:00",
+      "summary": "Post Malone is developing a video game that’s largely inspired by his love for the trading card game Magic: The Gathering. Titled “Sundown,” the game is a sci-fi western, online multiplayer deckbuilding strategy game. The upcoming game, which is set to debut in early access on Steam in 2027, is developed by Gylee Games based […]"
+    },
+    {
+      "title": "‘It Takes Two’ Video Game Sequel Coming in 2028",
+      "url": "https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T02:43:38+00:00",
+      "summary": "A sequel to the popular co-op game “It Takes Two” is coming in 2028 from developer Hazelight Studios. The news was revealed Thursday during The Game Awards by Hazelight chief Josef Fares, who rolled out the first-look footage for the game, which is titled “It Takes Another Two.” Per Hazelight’s description for the “It Takes […]"
+    },
+    {
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T02:42:20+00:00",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+    },
+    {
+      "title": "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
+      "url": "https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T02:37:59+00:00",
+      "summary": "The cast of “Family Ties” reunited on Thursday as part of NBC’s massive 100-year celebration. Michael J. Fox (Alex P. Keaton) Michael Gross (Steve Keaton), Justine Bateman (Mallory Keaton), Tina Yothers (Jennifer Keaton) and Tracey Pollan (Ellen Reed) came out on stage “NBC100: The Live Celebration,” which took place at the Dolby Theater in Los […]"
+    },
+    {
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T01:06:31+00:00",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+    },
+    {
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-11T00:12:22+00:00",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T00:02:31+00:00",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online."
+    },
+    {
+      "title": "Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-11T00:01:36+00:00",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion."
+    },
+    {
+      "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-11T00:00:39+00:00",
+      "summary": "The French electro duo say Dire Straits and Miami Vice helped to shape the game's sonic landscape."
+    },
+    {
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-10T23:43:05+00:00",
+      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+    },
+    {
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-10T22:55:00+00:00",
+      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]"
+    },
+    {
+      "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+      "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-10T21:08:33+00:00",
+      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV."
+    },
+    {
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-10T21:05:53+00:00",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
+    },
+    {
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-10T19:57:46+00:00",
+      "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield."
+    },
+    {
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-10T19:49:11+00:00",
+      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes."
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "TECH & AI",
+      "published": "2026-12-10T19:28:58+00:00",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\"."
+    },
     {
       "title": "Three years on, the Aravalli Green Wall exists mostly on paper",
       "url": "https://india.mongabay.com/2026/12/three-years-on-the-aravalli-green-wall-exists-mostly-on-paper/",
@@ -11,316 +299,28 @@
       "summary": "Over three years ago, Union Environment Minister Bhupender Yadav planted the first seed of the Aravalli Green Wall Initiative in Tikli village, Gurugram, Haryana. The gesture marked the launch of an ambitious plan to create a 1,400 kilometre long green belt across Delhi, Haryana, Rajasthan, and Gujarat — the four states home to the ancient […]"
     },
     {
-      "title": "A national bioclimatic atlas to support ecological research",
-      "url": "https://india.mongabay.com/short-article/2026/12/a-national-bioclimatic-atlas-to-support-ecological-research/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-10T14:03:07+00:00",
-      "summary": "Researchers at IIT, Delhi have developed a high-resolution climate dataset, IPEDClim, that provides 19 bioclimatic variables which are climate measurements usually derived from monthly temperature and rainfall data. These bioclimatic variables are useful for ecological research as they translate raw temperature and precipitation measurements into indicators "
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-10T16:30:00+00:00",
+      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities futu"
     },
     {
-      "title": "Saudi Box Office Surpasses 1 Billion Riyals Milestone as Local Thriller ‘The Watchful Eyes’ Scores Massive Opening Weekend",
-      "url": "https://variety.com/2026/film/global/saudi-box-office-1-billion-riyals-watchful-eyes-1236971100/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T13:33:15+00:00",
-      "summary": "Saudi Arabia’s annual box office has surpassed the symbolically significant 1 billion riyals ($267 million) box office mark for the first time since cinemas returned in 2018 following a 35-year ban. And, in an even more significant twist, Saudi movies now appear to be on track to outperform Hollywood blockbusters. This moviegoing milestone is taking […]"
-    },
-    {
-      "title": "Jacob Elordi, Margot Robbie, Audra McDonald and Magic Johnson to Co-Chair 2027 Met Gala",
-      "url": "https://variety.com/2026/legit/news/met-gala-2027-co-chairs-jacob-elordi-margot-robbie-1236971069/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T13:30:00+00:00",
-      "summary": "Jacob Elordi, Margot Robbie, Audra McDonald and Magic Johnson will co-chair the 2027 Met Gala alongside Anna Wintour. A fundraiser for the Metropolitan Museum of Art’s Costume Institute, the gala will coincide with the “extraORDINARY: Fashion and the Poetics of the Everyday” exhibition. As always, it will take place on the first Monday in May […]"
-    },
-    {
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T13:26:22+00:00",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards."
-    },
-    {
-      "title": "More swamp deer but fewer fawns in Manas’ growing population",
-      "url": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-10T13:24:16+00:00",
-      "summary": "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park. Its population has grown from 62 in 2017 to 174 in April 2023, according to a study published in Scientific Reports. The recovery is striking given the park’s history. Wildlife numbers in the park dropped because of poaching and civil unrest […]"
-    },
-    {
-      "title": "Sol Bondy and Fred Burle, Producers on ‘Holy Spider’ and ‘The Secret Agent,’ to Be Honored by Max Ophüls Film Festival (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/global/sol-bondy-fred-burle-max-ophuls-1236971148/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T13:06:09+00:00",
-      "summary": "The Max Ophüls Film Festival, the leading festival for emerging German-language cinema, is to honor Berlin-based production company One Two Films. The company, led by Sol Bondy and Fred Burle, has been attached to such arthouse hits as Ali Abbasi’s “Holy Spider,” which was in Cannes competition in 2022, winning best actress for Zar Amir […]"
-    },
-    {
-      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T12:48:14+00:00",
-      "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation."
-    },
-    {
-      "title": "Embracer Boss on ‘Lord of the Rings’ Theme Park Discussions and How Sophie Turner’s ‘Tomb Raider’ Shows Lara Croft at ‘Her Strongest and Sassiest’",
-      "url": "https://variety.com/2026/film/global/embracer-phil-rogers-lord-of-the-rings-theme-park-tomb-raider-1236967517/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T12:36:21+00:00",
-      "summary": "In 2022, when the “Lord of the Rings” film and gaming rights came up for sale, many expected an epic battle between corporate titans Warner Bros. and Amazon. Instead plucky Swedish video game startup Embracer Group nabbed the fantasy genre’s crown jewel. Founded in 2011, Embracer was mainly a games publisher before a mid-pandemic spending […]"
-    },
-    {
-      "title": "RTL Boss Clément Schwebig on TF1’s $2.1 Billion Bid to Acquire M6, Streaming Ambitions and Challenging YouTube With ‘A Proper Alternative for Advertisers’",
-      "url": "https://variety.com/2026/tv/global/rtl-boss-clement-schwebig-tf1-2-1-billion-bid-m6-1236971139/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T12:30:59+00:00",
-      "summary": "France’s two biggest commercial broadcasters, TF1 and M6, are making another attempt to join forces, four years after their proposed merger fell apart over antitrust concerns. This time around, the planned deal is structured as an acquisition, and the companies are betting that the rise of YouTube and other global streaming platforms has fundamentally change"
-    },
-    {
-      "title": "Beverley Knight to join Legally Blonde The Musical",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71wv8jezwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T12:22:03+00:00",
-      "summary": "Beverley Knight is joining the cast of the musical at the London Coliseum in the role of Paulette."
-    },
-    {
-      "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
-      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T12:03:26+00:00",
-      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes."
-    },
-    {
-      "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T11:48:21+00:00",
-      "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills."
-    },
-    {
-      "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T11:35:03+00:00",
-      "summary": "He is one of the show's longest-serving professional dancers and will bow out in this year's Christmas special."
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-10T16:12:40+00:00",
+      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]"
     },
     {
       "title": "ChatGPT spots man is having stroke in chat about tech support",
       "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
       "category": "TECH & AI",
-      "published": "2026-12-10T11:32:50+00:00",
+      "published": "2026-12-10T16:09:02+00:00",
       "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
-    },
-    {
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "TECH & AI",
-      "published": "2026-12-10T11:25:53+00:00",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails."
-    },
-    {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T11:20:41+00:00",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours."
-    },
-    {
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T11:18:16+00:00",
-      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital."
-    },
-    {
-      "title": "Women Get More Lead Roles on Streaming Shows but Diversity Still Lags, Finds UCLA Hollywood Report",
-      "url": "https://variety.com/2026/streaming/news/streaming-diversity-women-ucla-hollywood-report-1236968182/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T11:00:00+00:00",
-      "summary": "Leading roles in TV streaming series for women in Hollywood increased this year, but only for white women, according to UCLA’s newly released Hollywood Diversity Report. The study, released Thursday, analyzed the top 250 television shows on streaming platforms in 2025, as ranked by Nielsen’s measurement of total minutes viewed. Researchers found that the ind"
-    },
-    {
-      "title": "Dash Shaw’s ‘Unknownia’ Boarded by the Match Factory Ahead of Sundance Premiere",
-      "url": "https://variety.com/2026/film/global/dash-shaw-unknownia-the-match-factory-sundance-1236971111/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T11:00:00+00:00",
-      "summary": "The Match Factory has boarded international sales for “Unknownia,” the latest feature film from American filmmaker and graphic novelist Dash Shaw. The film will have its world premiere at the Sundance Film Festival in the Next section. Shaw won the festival’s Next Innovator Award for “Cryptozoo” in 2021. The voice cast features Tim Roth, Barbara […]"
-    },
-    {
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T10:55:51+00:00",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
-    },
-    {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T10:27:49+00:00",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
-    },
-    {
-      "title": "‘Chainsaw Man’ Creator’s Early Work Became Prime Video’s Emmy-Nominated ‘Tatsuki Fujimoto 17-26’ by Letting Seven Directors ‘Go All Out’",
-      "url": "https://variety.com/2026/tv/news/chainsaw-man-creator-early-work-tatsuki-fujimoto-17-26-1236971098/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T10:26:01+00:00",
-      "summary": "Before “Chainsaw Man” and “Look Back,” Fujimoto Tatsuki was writing short stories, eight of them from age 17 to 26. Producer Oyama Ryo, president and CEO of Avex Animation Labels, turned them into an anime anthology by splitting them among seven directors and six animation studios, with no attempt to make the results match. “Tatsuki […]"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T10:10:25+00:00",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
-    },
-    {
-      "title": "Turner Prize puts town in 'creative universe'",
-      "url": "https://www.bbc.co.uk/news/articles/crd91p4v03k9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T10:00:11+00:00",
-      "summary": "Thousands or people from all over the world visit Middlesbrough to see the Turner Prize exhibition."
-    },
-    {
-      "title": "Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘Hamburg Days’",
-      "url": "https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T09:38:20+00:00",
-      "summary": "The Berlinale has revealed the first films and series to join the previously announced opening film, “Zoma,” in the official selection of next year’s festival, which runs Feb. 10-21. Among those selected are “The Housekeeper,” starring Anthony Hopkins, “Return of Stanley Atwell,” with Nicholas Galitzine, and Beatles series “Hamburg Days.” Richard Eyre, who d"
-    },
-    {
-      "title": "‘Black Doves’ Renewed for Season 3 at Netflix",
-      "url": "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T09:13:46+00:00",
-      "summary": "“Black Doves,” Netflix’s spy thriller starring Keira Knightley, Ben Whishaw and Sarah Lancashire, has been renewed for a third season. The news comes one month after the release of Season 2, which spent four weeks on the Netflix Top 10, peaking with 6.6 million views in its first full week of availability. Season 1 premiered […]"
-    },
-    {
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T08:18:07+00:00",
-      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
-    },
-    {
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T07:27:46+00:00",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
-    },
-    {
-      "title": "BBC speaks to the stars of Dune: Part Three on red carpet",
-      "url": "https://www.bbc.co.uk/news/videos/cqn4erxryzx4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T06:25:16+00:00",
-      "summary": "BBC News culture correspondent Noor Nanji spoke to the cast of Dune at the London premiere."
-    },
-    {
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-10T05:49:20+00:00",
-      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
-    },
-    {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-10T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]"
-    },
-    {
-      "title": "A Wet Turnaround for the Four Corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-10T05:01:00+00:00",
-      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
-    },
-    {
-      "title": "Watch: A close up look at the four Turner Prize contenders",
-      "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-10T04:55:22+00:00",
-      "summary": "The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art."
-    },
-    {
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "TECH & AI",
-      "published": "2026-12-10T03:04:24+00:00",
-      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect."
-    },
-    {
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-10T00:00:10+00:00",
-      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing."
-    },
-    {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-09T23:16:19+00:00",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]"
-    },
-    {
-      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-09T23:05:22+00:00",
-      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
-    },
-    {
-      "title": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
-      "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-09T22:53:02+00:00",
-      "summary": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya."
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-09T21:58:09+00:00",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) "
     }
   ],
   "source_errors": []
