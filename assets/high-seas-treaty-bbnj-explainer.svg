@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">What the UN High Seas Treaty covers</title>
+<desc id="desc">A schematic ocean map showing national coastal waters, a 200 nautical mile exclusive economic zone, and the high seas beyond national jurisdiction, with four treaty themes: marine genetic resources, marine protected areas, environmental impact assessments, and technology sharing.</desc>
+<defs><linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dce9e5"/><stop offset="1" stop-color="#a9c9c5"/></linearGradient><linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8ddc9"/><stop offset="1" stop-color="#cdbb9c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#f6f3eb"/><text x="64" y="70" font-family="Georgia,serif" font-size="38" fill="#243b34">The High Seas Treaty, explained</text><text x="66" y="108" font-family="Arial,sans-serif" font-size="17" fill="#60746c">A global rulebook for biodiversity beyond national waters</text>
+<rect x="64" y="145" width="1072" height="420" rx="22" fill="url(#sea)"/>
+<path d="M64 145 H280 C250 205 300 260 262 316 C234 359 272 416 229 466 C204 497 217 534 190 565 H64Z" fill="url(#land)"/>
+<path d="M280 145 C250 205 300 260 262 316 C234 359 272 416 229 466 C204 497 217 534 190 565" fill="none" stroke="#8c795b" stroke-width="4"/>
+<path d="M340 150 C305 225 360 280 320 345 C285 410 340 480 280 560" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 10"/>
+<text x="100" y="220" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#554a38">LAND</text>
+<text x="350" y="205" font-family="Arial,sans-serif" font-size="17" fill="#294d53">National waters &amp; EEZ</text>
+<text x="710" y="205" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#21484d">HIGH SEAS</text>
+<text x="710" y="235" font-family="Arial,sans-serif" font-size="15" fill="#365c60">Beyond national jurisdiction</text>
+<g fill="#f7f5ed" stroke="#5c8b86" stroke-width="2"><rect x="590" y="285" width="225" height="82" rx="13"/><rect x="840" y="285" width="245" height="82" rx="13"/><rect x="590" y="390" width="225" height="82" rx="13"/><rect x="840" y="390" width="245" height="82" rx="13"/></g>
+<g font-family="Arial,sans-serif" fill="#28443e" font-size="16" font-weight="bold"><text x="610" y="318">Marine genetic</text><text x="610" y="340">resources</text><text x="860" y="318">Marine protected</text><text x="860" y="340">areas</text><text x="610" y="423">Environmental impact</text><text x="610" y="445">assessments</text><text x="860" y="423">Capacity &amp; technology</text><text x="860" y="445">sharing</text></g>
+<text x="88" y="535" font-family="Arial,sans-serif" font-size="15" fill="#675b47">Coastal state</text><text x="350" y="535" font-family="Arial,sans-serif" font-size="14" fill="#31575b">200 nautical miles is the usual EEZ limit</text>
+<text x="66" y="598" font-family="Arial,sans-serif" font-size="13" fill="#6a746d">Original Vridhi explainer · schematic, not to scale</text></svg>
