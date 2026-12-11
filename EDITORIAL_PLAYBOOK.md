@@ -54,7 +54,22 @@ This standard applies to every article published across Discover, Earth, Origina
 
 The order and depth may change for breaking news, interviews, opinion, explainers, investigations, reviews and service journalism. Do not pad short stories to fit a template.
 
-## 3. Source and originality rules
+## 3. Mandatory photo-first visual standard — every article
+
+This is a fixed requirement for every new article and every substantial article refresh across Discover, Earth, Originals, Experiences and the Journal.
+
+- Lead with a genuine, story-specific documentary/editorial photograph wherever one is available and legally usable. Do not default to abstract SVGs, decorative diagrams, generic AI artwork or unrelated stock photos as the hero.
+- Show the actual people and institutions central to the story: relevant politicians, ministers, public officials, regulators, experts, workers, organisers or other decision-makers. Use the correct people and event; do not use a lookalike or an unrelated politician as visual shorthand.
+- Show people living with the consequences: farmers, workers, commuters, residents, patients, students, small businesses and other affected communities, as relevant to the story. Prioritise ground-level photographs that make the public impact visible.
+- Show the actual subject or need of the hour: the location, infrastructure, crop, product, public service, environment, event or process being reported.
+- Place supporting photographs inside the article body beside the sections they explain. Do not stop at a hero image. Use a meaningful mix of people, place, process and impact; normally include at least two relevant in-body visuals for a standard feature/explainer when suitable rights-cleared material exists. Do not pad a short breaking-news item with irrelevant images.
+- Every image must have a factual caption and descriptive alt text. Credit the photographer, agency, institution or rights holder as required by the licence. Preserve licence/attribution records.
+- Prefer original Vridhi reporting photographs, official press photographs, public-domain government images and properly licensed editorial photographs. Verify reuse rights before publication. Do not assume that an image is free because it appears in search results. Never hotlink a third-party image; store a rights-cleared copy in the site's assets.
+- Never fabricate documentary scenes, public-figure appearances, quotes, events or evidence with AI imagery. AI-generated visuals may be used only as clearly labelled explanatory artwork when documentary photography is unavailable or unsuitable; never imply that they depict a real event or person.
+- Diagrams, maps, timelines, charts and infographics are supporting visuals, not substitutes for relevant photographs. Use them when they explain data, geography or process that a photograph cannot.
+- If a relevant, rights-cleared photograph cannot be obtained, do not invent or silently substitute a generic image. Use a clearly labelled explanatory graphic only if useful, and record the image limitation for editorial review.
+
+## 4. Source and originality rules
 
 - Discover stories across multiple credible publishers, specialist publications, news agencies, public datasets and official sources.
 - Use publisher reporting to identify leads and understand context; do not copy, lightly rewrite or reproduce their distinctive expression.
@@ -79,7 +94,7 @@ Use this as a planning guide, not a rigid quota:
 
 Breaking developments may change the mix. Avoid publishing multiple thin stories on the same event merely to reach 10.
 
-## 5. Pre-publication quality gate
+## 6. Pre-publication quality gate
 
 An article is not ready until an editor has checked:
 - Original angle and reader value are clear.
@@ -88,7 +103,7 @@ An article is not ready until an editor has checked:
 - Headline and standfirst accurately represent the article.
 - Direct answer, context and implications are present where relevant.
 - SEO title, meta description, canonical, social metadata and indexability are correct.
-- Semantic headings, image alt text, caption and internal links are present.
+- Semantic headings, a relevant photo-first hero, supporting in-body photographs, accurate image captions/credits, descriptive alt text and internal links are present; any visual exception is justified.
 - Appropriate Article or NewsArticle JSON-LD is valid and matches visible content.
 - Author, publisher, datePublished and dateModified are accurate.
 - AEO, GEO and LLMO checks above are satisfied.
@@ -97,7 +112,7 @@ An article is not ready until an editor has checked:
 
 A missing item should be fixed or explicitly marked not applicable with a reason. Do not manufacture metadata to make a checklist pass.
 
-## 6. Publishing and automation safeguards
+## 7. Publishing and automation safeguards
 
 - Treat source-feed headlines as leads, not Vridhi articles.
 - Keep research notes, drafts and published pages clearly separated.
@@ -106,6 +121,6 @@ A missing item should be fixed or explicitly marked not applicable with a reason
 - Scheduled automation must log its refresh time, source links, failures and editorial status. Never show an old feed as live.
 - Do not claim continuous monitoring, successful deployment, indexing or analytics activity unless verified.
 
-## 7. Measurement
+## 8. Measurement
 
 Track per article: indexability, impressions, clicks, search queries, referral sources, engaged reading, internal-link clicks, returning readers and corrections. Use performance data to improve coverage and usefulness, not to justify clickbait or duplicate content.
