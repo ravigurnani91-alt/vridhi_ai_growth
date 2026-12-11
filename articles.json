@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "articles": [
+    {
+      "title": "India Joins the High Seas Treaty: What Changes From January 2027?",
+      "description": "India deposited its ratification of the UN High Seas Treaty on 4 December 2026. It takes effect for India on 3 January 2027. Here is what the BBNJ Agreement covers and what comes next.",
+      "image": "https://vridhi.ink/assets/high-seas-treaty-bbnj-explainer.svg",
+      "published": "2026-12-11",
+      "modified": "2026-12-11",
+      "url": "journal/india-high-seas-treaty-what-changes-for-india/",
+      "section": "Discover",
+      "topic": "India High Seas Treaty ratification",
+      "imageAlt": "India Joins the High Seas Treaty: What Changes From January 2027?"
+    },
     {
       "title": "Why Does Delhi's Air Get So Bad in Winter? What the Data Shows",
       "description": "Why Delhi's winter air turns toxic: weak winds, temperature inversion, fog, regional smoke and local sources like vehicles. What the 2025 data says about how much comes from outside the city.",
