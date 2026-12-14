@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "articles": [
+    {
+      "title": "You Don't Have to Visit a Mountain to Love It: Nanda Devi and Conservation",
+      "description": "Discover why Nanda Devi's fragile Himalayan wilderness needs protection, how irresponsible tourism leaves waste behind, and why conservation begins in our homes, streets and neighbourhoods.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt._Nanda_Devi.jpg?width=1600",
+      "published": "2026-12-14",
+      "modified": "2026-12-14",
+      "url": "journal/you-dont-have-to-visit-a-mountain-to-love-it/",
+      "section": "Earth",
+      "topic": "Nanda Devi conservation",
+      "imageAlt": "You Don't Have to Visit a Mountain to Love It: Nanda Devi and Conservation"
+    },
     {
       "title": "₹5,451-Crore Gumani–Malda Rail Project: What the New Lines Could Change for Eastern India",
       "description": "The approved 59-km multitracking project will add third and fourth lines across West Bengal and Jharkhand, with a new Ganga bridge and a planned completion by 2029–30.",
