@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "programme": "Vridhi 24-article editorial programme",
+  "created_at": "2026-12-16T19:35:59+05:30",
+  "branch": "foundation/vridhi-umbrella",
+  "cadence": "Monday, Wednesday, Friday; three quality-led articles per week",
+  "status_note": "Proposed topics are not yet researched or approved. Only item 1 has an initial research pass; it remains held before drafting/publication.",
+  "items": [
+    {
+      "n": 1,
+      "area": "Discover",
+      "title": "The Bridges That Grow: How Meghalaya’s Living Roots Become Architecture",
+      "status": "researched_partial",
+      "slug_proposed": "meghalaya-living-root-bridges-grown-architecture",
+      "why": "Indigenous Khasi and Jaintia knowledge, botany, engineering and community infrastructure; a compelling story about infrastructure that grows rather than being assembled.",
+      "verified_sources": [
+        "https://megbiodiversity.nic.in/living-root-bridges",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312200&lang=2&reg=48",
+        "https://pubmed.ncbi.nlm.nih.gov/31439904/",
+        "https://www.worldbank.org/en/news/feature/2025/05/06/restoring-the-environment-and-helping-communities-in-meghalaya",
+        "https://www.undp.org/india/stories/conserving-living-root-bridges-meghalaya"
+      ],
+      "gaps": [
+        "Read full peer-reviewed studies and separate measured results from institutional descriptions.",
+        "Secure explicit reuse permission or verified open licence for each documentary photograph.",
+        "Community perspectives need direct, attributable reporting; do not imply interviews have occurred."
+      ],
+      "draft": false,
+      "published": false
+    },
+    {
+      "n": 2,
+      "area": "Discover",
+      "title": "The Stepwells That Were More Than Water Tanks",
+      "status": "proposed",
+      "slug_proposed": "indian-stepwells-water-social-architecture"
+    },
+    {
+      "n": 3,
+      "area": "Discover",
+      "title": "Dholavira After the Monsoon: Reading a Harappan Water Landscape",
+      "status": "proposed",
+      "slug_proposed": "dholavira-water-landscape-harappan"
+    },
+    {
+      "n": 4,
+      "area": "Discover",
+      "title": "Why Some Old Cities Were Built Around Wind",
+      "status": "proposed",
+      "slug_proposed": "historic-cities-wind-architecture"
+    },
+    {
+      "n": 5,
+      "area": "Discover",
+      "title": "The Forgotten Engineering of Rajasthan’s Johads",
+      "status": "proposed",
+      "slug_proposed": "rajasthan-johads-community-water-engineering"
+    },
+    {
+      "n": 6,
+      "area": "Discover",
+      "title": "A City Written in Stone: How Inscriptions Change Local History",
+      "status": "proposed",
+      "slug_proposed": "indian-city-history-stone-inscriptions"
+    },
+    {
+      "n": 7,
+      "area": "Earth",
+      "title": "Where Does a City’s Wastewater Go When There Is No Drain",
+      "status": "proposed",
+      "slug_proposed": "city-wastewater-no-drainage-solutions"
+    },
+    {
+      "n": 8,
+      "area": "Earth",
+      "title": "The Last Mile of Drinking Water: Why Reservoir Storage Is Not Household Supply",
+      "status": "proposed",
+      "slug_proposed": "reservoir-storage-household-water-supply"
+    },
+    {
+      "n": 9,
+      "area": "Earth",
+      "title": "What Happens to a Lake When Its Catchment Is Built Over",
+      "status": "proposed",
+      "slug_proposed": "urban-lake-catchment-land-use"
+    },
+    {
+      "n": 10,
+      "area": "Earth",
+      "title": "The Hidden Work of Keeping Urban Wetlands Alive",
+      "status": "proposed",
+      "slug_proposed": "urban-wetlands-maintenance-india"
+    },
+    {
+      "n": 11,
+      "area": "Earth",
+      "title": "Can Small Cities Measure Their Air Properly?",
+      "status": "proposed",
+      "slug_proposed": "small-city-air-quality-measurement"
+    },
+    {
+      "n": 12,
+      "area": "Earth",
+      "title": "The Journey of One Plastic Wrapper Through an Indian City",
+      "status": "proposed",
+      "slug_proposed": "plastic-waste-journey-indian-city"
+    },
+    {
+      "n": 13,
+      "area": "Originals",
+      "title": "Why Maps Can Make a Place Look More Certain Than It Is",
+      "status": "proposed",
+      "slug_proposed": "maps-data-uncertainty-explained"
+    },
+    {
+      "n": 14,
+      "area": "Originals",
+      "title": "The Difference Between an Estimate, a Forecast and a Fact",
+      "status": "proposed",
+      "slug_proposed": "estimate-forecast-fact-difference"
+    },
+    {
+      "n": 15,
+      "area": "Originals",
+      "title": "How Memory Turns Family Stories Into Local History",
+      "status": "proposed",
+      "slug_proposed": "oral-history-memory-local-history"
+    },
+    {
+      "n": 16,
+      "area": "Originals",
+      "title": "What Makes a Scientific Discovery Reproducible?",
+      "status": "proposed",
+      "slug_proposed": "scientific-discovery-reproducibility"
+    },
+    {
+      "n": 17,
+      "area": "Originals",
+      "title": "The Quiet Economics of Repairing Instead of Replacing",
+      "status": "proposed",
+      "slug_proposed": "repair-economy-repairing-replacing"
+    },
+    {
+      "n": 18,
+      "area": "Originals",
+      "title": "Why Good Public Data Still Fails to Answer Everyday Questions",
+      "status": "proposed",
+      "slug_proposed": "public-data-everyday-questions"
+    },
+    {
+      "n": 19,
+      "area": "Experiences",
+      "title": "How to Read a Historic City on Foot",
+      "status": "proposed",
+      "slug_proposed": "how-to-read-historic-city-walking"
+    },
+    {
+      "n": 20,
+      "area": "Experiences",
+      "title": "A Field Guide to Visiting a Stepwell Responsibly",
+      "status": "proposed",
+      "slug_proposed": "visit-stepwell-responsibly-field-guide"
+    },
+    {
+      "n": 21,
+      "area": "Experiences",
+      "title": "A Slow Journey Through Udaipur’s Water Landscape",
+      "status": "proposed",
+      "slug_proposed": "udaipur-water-landscape-field-guide"
+    },
+    {
+      "n": 22,
+      "area": "Experiences",
+      "title": "How to Visit Living Heritage Without Turning It Into a Backdrop",
+      "status": "proposed",
+      "slug_proposed": "responsible-visiting-living-heritage"
+    },
+    {
+      "n": 23,
+      "area": "Experiences",
+      "title": "A Beginner’s Guide to Reading a Museum Object",
+      "status": "proposed",
+      "slug_proposed": "how-to-read-museum-object"
+    },
+    {
+      "n": 24,
+      "area": "Experiences",
+      "title": "The Curious Traveller’s Guide to Observing a River",
+      "status": "proposed",
+      "slug_proposed": "curious-travellers-river-field-guide"
+    }
+  ]
+}
