@@ -1,9 +1,81 @@
 {
-  "updated": "2026-12-19T04:33:24.699994+00:00",
+  "updated": "2026-12-19T11:42:27.396280+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
     {
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
+      "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T09:52:09+00:00",
+      "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy “Phantom Busters.” The “Jujutsu Kaisen” trailer introduces Hana Kurusu, a new character voiced by Koshimizu Ami and Sawashiro Miyuki. […]"
+    },
+    {
+      "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+      "url": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T09:32:30+00:00",
+      "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was unveiled at the “My Hero Academia” Jump Stage at Jump Festa, where fans were shown early details along with a […]"
+    },
+    {
+      "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T08:50:38+00:00",
+      "summary": "The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West’s Dalai Lama remarks. The film’s official Weibo account announced the cancellation of the […]"
+    },
+    {
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T08:04:25+00:00",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
+    },
+    {
+      "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T07:52:56+00:00",
+      "summary": "China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West’s remarks that star Timothee Chalamet’s look in the film drew on the Dalai Lama. The first round of previews had been scheduled […]"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-19T07:27:23+00:00",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-19T05:13:33+00:00",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
+    },
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-19T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole P"
+    },
+    {
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-19T04:47:47+00:00",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
+    },
+    {
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
@@ -59,6 +131,14 @@
       "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
     },
     {
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+      "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-19T00:27:37+00:00",
+      "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
+    },
+    {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -107,68 +187,12 @@
       "summary": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]"
     },
     {
-      "title": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
-      "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-18T22:07:39+00:00",
-      "summary": "“Hawaii Five-O” star Kenneth “Chi” McBride’s cause of death was arteriosclerotic cardiovascular disease, according to his death certificate that was obtained by People. Chronic kidney disease and class I obesity were significant conditions contributing to his death, but didn’t result in the underlying cause. McBride’s son, Courtney, announced the actor’s dea"
-    },
-    {
-      "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
-      "url": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-18T22:04:47+00:00",
-      "summary": "A week out from the 2026 Game Awards, and the internet is still buzzing from all the big titles announced and trailers unveiled in between the presentations of the night’s top honors. Among the slew of splashy pieces of news were Lady Gaga joining “The Witcher 4″; Amazon’s “Secret Level” Season 2 trailer; Post Malone’s […]"
-    },
-    {
-      "title": "College Football Playoff 2026: Here’s Where to Watch Indiana Hoosiers vs. BYU Cougars Live Online",
-      "url": "https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-18T22:00:00+00:00",
-      "summary": "With the end of the 2026-2027 NCAA College Football season, the College Football Playoff begins with the No. 9-ranked Indiana Hoosiers (11-2) vs. No. 8-ranked BYU Cougars (10-2) at LaVell Edwards Stadium in Provo, Utah. The CFP game happens on Friday, Dec. 18, with a start time of 7 p.m. ET/4 p.m. PT. You can […]"
-    },
-    {
-      "title": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team",
-      "url": "https://variety.com/2026/music/news/grammy-pe-wing-to-honor-jimmy-jam-terry-lewis-1236979340/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-18T21:52:06+00:00",
-      "summary": "Ahead of the 2027 Grammys, the Recording Academy Producers & Engineers Wing will salute the legendary songwriting-production duo Jimmy Jam & Terry Lewis at its annual Grammy Week Celebration, taking place Wednesday, Feb. 3. With a discography that includes smashes with Beyoncé, Céline Dion, Elton John, Janet Jackson, Michael Jackson and many more, Jam & […]"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-18T21:45:15+00:00",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-18T21:18:24+00:00",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
-    },
-    {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
       "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
       "source": "NASA",
       "category": "SCIENCE & SPACE",
       "published": "2026-12-18T20:21:49+00:00",
       "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space "
-    },
-    {
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-18T19:57:35+00:00",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
     },
     {
       "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -243,14 +267,6 @@
       "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System en"
     },
     {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-18T15:26:35+00:00",
-      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a prac"
-    },
-    {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -305,22 +321,6 @@
       "category": "ENTERTAINMENT",
       "published": "2026-12-18T11:17:04+00:00",
       "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission."
-    },
-    {
-      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-18T10:28:56+00:00",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month."
-    },
-    {
-      "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-18T10:22:03+00:00",
-      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain."
     }
   ],
   "source_errors": []
