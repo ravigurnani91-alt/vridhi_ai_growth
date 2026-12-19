@@ -1,3 +1,18 @@
+/* Google Analytics 4 — Vridhi sitewide measurement */
+(function () {
+  if (window.__vridhiGaInitialized) return;
+  window.__vridhiGaInitialized = true;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ window.dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', 'G-KP51276K9G', { send_page_view: true });
+  var gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-KP51276K9G';
+  document.head.appendChild(gaScript);
+})();
+
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.main-nav');
 if (menuButton && nav) {
