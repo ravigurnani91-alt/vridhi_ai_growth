@@ -36,12 +36,12 @@ jobs:
         run: python scripts/download_election_freebies_images.py
       - name: Commit local image assets
         run: |
-          if git diff --quiet -- assets/election-freebies; then
+          git add assets/election-freebies
+          if git diff --cached --quiet; then
             echo "Editorial photographs are already present."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/election-freebies
           git commit -m "Add optimised editorial photos for election freebies feature"
           git push origin HEAD:foundation/vridhi-umbrella
