@@ -1,7 +1,239 @@
 {
-  "updated": "2026-12-22T00:13:56.677559+00:00",
+  "updated": "2026-12-22T13:43:40.651406+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
+    {
+      "title": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
+      "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T13:30:23+00:00",
+      "summary": "Microsoft’s Xbox Live gaming network was experiencing a major outage Tuesday, with the technical issues blocking users from signing into their profiles and preventing them accessing certain games and apps. “We’re aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to […]"
+    },
+    {
+      "title": "Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds",
+      "url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T12:59:47+00:00",
+      "summary": "As entertainment companies barrel toward producing AI content, a new report shows Gen Z plans to place its attention elsewhere. A new year-end survey from Bain & Company, “You Can Trust Us: Established Media’s Edge in the AI Age,” found U.S. respondents between the ages of 18 and 24 who refused to engage with AI-generated […]"
+    },
+    {
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T12:57:35+00:00",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+    },
+    {
+      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T12:51:13+00:00",
+      "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format."
+    },
+    {
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T12:47:13+00:00",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+    },
+    {
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T12:47:12+00:00",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
+    },
+    {
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "TECH & AI",
+      "published": "2026-12-22T12:44:31+00:00",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
+    },
+    {
+      "title": "The year climate impacts outpaced climate talks",
+      "url": "https://india.mongabay.com/2026/12/the-year-climate-impacts-outpaced-climate-talks/",
+      "source": "Mongabay India",
+      "category": "EARTH & DISCOVERY",
+      "published": "2026-12-22T12:36:14+00:00",
+      "summary": "On November 19, the planet began a spell it had never seen before. Global temperatures rose more than 2°C above pre-industrial levels and stayed there for 12 days in a row. Under the Paris Agreement, countries have pledged to keep global warming well below this threshold. That same day, climate negotiators who were gathered at […]"
+    },
+    {
+      "title": "Gillian Anderson to Be Honored by London Critics’ Circle",
+      "url": "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T12:26:20+00:00",
+      "summary": "Gillian Anderson will be the recipient of the Dilys Powell Award for Career Excellence at the 47th annual London Critics’ Circle Film Awards, taking place on Feb. 7 at London’s Ham Yard Hotel. Anderson, who has won two Primetime Emmy Awards, two Golden Globes and four Actor Awards, achieved global recognition playing Special Agent Dana […]"
+    },
+    {
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T12:11:00+00:00",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+    },
+    {
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T11:56:42+00:00",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+    },
+    {
+      "title": "‘The Bend in the River’ Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance",
+      "url": "https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T11:45:28+00:00",
+      "summary": "There’s an inevitable melancholy to any sort of long-term, time-lapse documentary project — like, most famously, Michael Apted’s “7 Up” series — in which filmmakers check in on the same human subjects over a substantial span of years. As we note in close detail how time has aged, altered or withered people who are otherwise […]"
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T11:40:09+00:00",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+    },
+    {
+      "title": "Banksy artwork covered by wooden box next to a portable toilet",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T11:39:14+00:00",
+      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport."
+    },
+    {
+      "title": "European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges",
+      "url": "https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T11:11:36+00:00",
+      "summary": "Vue, one of the world’s leading movie theater operators, is up for sale with U.S.-based investor Elliott Advisors reported to be among those in discussion with the company about a £1.5 billion ($1.92 billion) bid. Vue has 1,949 screens across 218 sites in eight countries across Europe. Its chief rival is Odeon Cinemas Group, which […]"
+    },
+    {
+      "title": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T10:32:49+00:00",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
+    },
+    {
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T10:12:07+00:00",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
+    },
+    {
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T09:11:43+00:00",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright."
+    },
+    {
+      "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+      "url": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T08:18:29+00:00",
+      "summary": "Disney+ and Hulu have unveiled a first look at “The Koreans,” the Lee Byung-hun-led reworking of FX spy drama “The Americans,” as part of a sizzle reel offering early glimpses of seven Korean titles due in 2027. The reel, which arrived Monday alongside first-look photos, also previews dramas “Born Guilty,” “Code,” “A Man’s Man” and […]"
+    },
+    {
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T07:46:08+00:00",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+    },
+    {
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T07:28:17+00:00",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
+    },
+    {
+      "title": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T06:24:00+00:00",
+      "summary": "Taapsee Pannu and Sakshi Tanwar headline “Baawri,” a Hindi crime drama about a mismatched pair of police officers chasing a spate of suspicious deaths in rural Rajasthan, set to debut on Prime Video on Jan. 8. Anupam Sinha and Maqbool Khan directed the film, which Anubhav Sinha produced through his Benaras Media Works banner, with […]"
+    },
+    {
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-22T06:00:17+00:00",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+    },
+    {
+      "title": "David Corenswet Says ‘Man of Tomorrow’ Will ‘Develop’ Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’",
+      "url": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T05:59:10+00:00",
+      "summary": "David Corenswet is giving DC fans an update on the forthcoming “Superman” sequel “Man of Tomorrow” and how it will further develop the rivalry — and relationship — between Clark Kent and Lex Luthor. While it’s been known that the follow-up film will focus on the superhero as he’s forced to team up with Luthor […]"
+    },
+    {
+      "title": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
+      "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T05:24:18+00:00",
+      "summary": "Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. “No, there hasn’t been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with “Taken 3.” “I […]"
+    },
+    {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-22T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]"
+    },
+    {
+      "title": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
+      "url": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T04:33:43+00:00",
+      "summary": "Jamie Dornan, who is set to star as Aragorn in “Lord of the Rings: The Hunt for Gollum,” recently opened up about his experience filming the eighth film in the Middle-earth franchise — and what it was like to see Ian McKellen, the original Gandalf. While appearing on the “My Life in Movies” show, host […]"
+    },
+    {
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T03:30:59+00:00",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18."
+    },
+    {
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-22T02:55:57+00:00",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+    },
     {
       "title": "'They could end up being your boss': The risks and rewards of workplace romances",
       "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
@@ -11,28 +243,12 @@
       "summary": "Many relationships start at work, despite there being a host of emotional and professional risks."
     },
     {
-      "title": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
-      "url": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T23:49:40+00:00",
-      "summary": "Britney Spears has come out in defense of Justin Timberlake in the wake of the Apple TV documentary series “Timberlake,” stating that “I wish people would leave Justin alone and stop hating on him.” In the docuseries, Timberlake opens up about their past relationship, addressing cheating allegations and Spears’ abortion that she described in her […]"
-    },
-    {
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T23:02:47+00:00",
-      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-21T22:52:24+00:00",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T23:43:48+00:00",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]"
     },
     {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -43,60 +259,28 @@
       "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     },
     {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T22:44:35+00:00",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T22:06:50+00:00",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the"
     },
     {
-      "title": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-      "url": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T22:32:47+00:00",
-      "summary": "Several original “Harry Potter” cast members have reprised their on-screen roles in the Broadway production of “Harry Potter and the Cursed Child,” but the former Boy Who Lived, Daniel Radcliffe, has no desire to be one of them. “No, I’m good,” the actor said during a recent episode of the “Sam Roberts’ Show” when asked […]"
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T21:27:20+00:00",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) as"
     },
     {
-      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-      "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T22:31:21+00:00",
-      "summary": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to prevent an AI-fueled apocalypse. In the final minutes of Saturday’s holiday episode, actor and host Timothée Chalamet highlighted the threats over reckless care for AI […]"
-    },
-    {
-      "title": "SAG Actor Awards Predictions 2027: ‘The Odyssey’ and ‘Widow’s Bay’ Lead Early Projections as Penélope Cruz Competes Against Herself",
-      "url": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T22:05:00+00:00",
-      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect […"
-    },
-    {
-      "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
-      "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T21:53:37+00:00",
-      "summary": "The worst-kept secret at this year’s Game Awards ended up still being one of the biggest announcements of the night when the “Star Wars: Knights of the Old Republic” remake was officially unveiled to the world. After suffering a last-minute leak online the day before the Dec. 10 show, which Bloomberg reported led to Game […]"
-    },
-    {
-      "title": "Inside SAG’s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
-      "url": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T21:50:00+00:00",
-      "summary": "There’s usually a moment at an awards show when somebody thanks the accountants. The Oscars have PricewaterhouseCoopers. The Emmys have Ernst & Young. The Grammys have Deloitte. The Golden Globes have KPMG. The Actor Awards Presented by SAG-AFTRA, the ceremony most of us still call the SAG Awards, have something else that no one seems […]"
-    },
-    {
-      "title": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’",
-      "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T21:03:32+00:00",
-      "summary": "Tom Holland learned to trust his instincts during the making of “Spider-Man: Brand New Day,” a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the “Grill Your Guest,” podcast, Holland went into greater detail on the process. “When we watched [director Destin Daniel Cretton’s] […]"
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T21:05:16+00:00",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control."
     },
     {
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -107,223 +291,37 @@
       "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix."
     },
     {
-      "title": "‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks",
-      "url": "https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T20:12:36+00:00",
-      "summary": "“Ebenezer” isn’t like any adaptation of Charles Dickens’ “A Christmas Carol” you’ve seen before. The PG-13 take on the holiday classic is genuinely terrifying at times, with a cast of ghostly and ghastly figures led by Johnny Depp in a prosthetic-enhanced Scrooge visage. Director Ti West brought on a prosthetics, hair and makeup team to […]"
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T20:28:21+00:00",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use."
     },
     {
-      "title": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
-      "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T20:00:00+00:00",
-      "summary": "Fox’s “Animation Domination” lineup of “Family Guy,” “Bob’s Burgers” and “American Dad,” which took the fall off, is back with new seasons starting Sunday, Feb. 21. Fox announced the return of all three shows as it revealed more of its Winter 2027 plans on Monday. Per the network, “Family Guy” is back with Season 25 […]"
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T20:25:40+00:00",
+      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of "
     },
     {
-      "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
-      "url": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T19:48:05+00:00",
-      "summary": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He […]"
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T19:56:24+00:00",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]"
     },
     {
-      "title": "Banksy artwork covered by wooden box with portable toilet next to it",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T19:33:03+00:00",
-      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport."
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T18:58:37+00:00",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-    },
-    {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T18:35:49+00:00",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T17:59:27+00:00",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
-    },
-    {
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T16:47:35+00:00",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "TECH & AI",
-      "published": "2026-12-21T15:54:41+00:00",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-    },
-    {
-      "title": "Operation Gaja shows Karnataka’s elephant management needs long-term vision",
-      "url": "https://india.mongabay.com/2026/12/operation-gaja-shows-why-elephant-management-needs-long-term-vision/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-21T13:44:12+00:00",
-      "summary": "The death of Pencil Kore, an adult bull elephant from Karnataka’s Hassan district, during a capture and translocation attempt by the Forest Department on December 11, has brought Operation Gaja to an abrupt halt. Following public uproar, the department has set up a fact-finding team headed by the Additional Principal Chief Conservator of Forests (APCCF), […]"
-    },
-    {
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T13:26:08+00:00",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
-    },
-    {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T13:08:30+00:00",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
-    },
-    {
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T13:01:36+00:00",
-      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
-    },
-    {
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T12:15:31+00:00",
-      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention."
-    },
-    {
-      "title": "El Niño puts India’s climate readiness to the test [Editor’s review]",
-      "url": "https://india.mongabay.com/2026/12/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-21T11:59:21+00:00",
-      "summary": "Nature does not obey political boundaries. Nature also does not obey boundaries set by calendars. Even then, by the time I write the editor’s review in the last weeks of every year, there is usually a sense of closure. The climate change conference of parties, timed in November-December, usually provides the final crescendo before the […]"
-    },
-    {
-      "title": "Tina Daheley named as new BBC Breakfast host",
-      "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T11:00:09+00:00",
-      "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty."
-    },
-    {
-      "title": "South East Water shareholders exploring possible sale",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-21T10:50:14+00:00",
-      "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\"."
-    },
-    {
-      "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T06:31:12+00:00",
-      "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family."
-    },
-    {
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-21T05:59:06+00:00",
-      "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
-    },
-    {
-      "title": "TV stars inspired by girl, 10, for Christmas song",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T05:45:19+00:00",
-      "summary": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie."
-    },
-    {
-      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-21T04:50:40+00:00",
-      "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You."
-    },
-    {
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-21T00:43:14+00:00",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips."
-    },
-    {
-      "title": "We're optimistic about the new Spanish government",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-21T00:27:51+00:00",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing."
-    },
-    {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-21T00:12:22+00:00",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
-    },
-    {
-      "title": "Watch: Tomasz Schafernaker says farewell to BBC Weather",
-      "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-20T23:52:22+00:00",
-      "summary": "Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster."
-    },
-    {
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-20T20:05:13+00:00",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews."
-    },
-    {
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-20T00:40:33+00:00",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning."
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-21T16:36:57+00:00",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]"
     }
   ],
-  "source_errors": [
-    "NASA: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "source_errors": []
 }
