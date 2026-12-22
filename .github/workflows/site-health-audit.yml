@@ -47,7 +47,7 @@ jobs:
               with urllib.request.urlopen(req, timeout=20) as r:
                   return r.status, r.read().decode("utf-8", "replace"), r.headers.get("Content-Type", "")
 
-          for path in ["/", "/ads.txt", "/sitemap.xml", "/about/", "/editorial-standards/", "/advertise/"]:
+          for path in ["/", "/ads.txt", "/sitemap.xml", "/about/", "/editorial-standards/", "/advertise/", "/journal/election-freebies-india-taxpayer-money/"]:
               try:
                   code, body, ctype = get(base + path)
                   report.append(f"- {path}: HTTP {code}")
