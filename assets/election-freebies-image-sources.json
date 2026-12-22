@@ -1,0 +1,59 @@
+{
+  "article": "journal/election-freebies-india-taxpayer-money",
+  "assets": [
+    {
+      "file": "election-freebies-woman-office.jpg",
+      "url": "https://images.pexels.com/photos/7580835/pexels-photo-7580835.jpeg?cs=srgb&dl=pexels-rdne-7580835.jpg&fm=jpg",
+      "source": "https://www.pexels.com/photo/woman-talking-on-the-phone-7580835/",
+      "credit": "RDNE Stock project / Pexels",
+      "license": "Pexels License",
+      "alt": "Indian businesswoman working in an office and speaking on the phone",
+      "caption": "An illustrative photograph of an Indian professional at work. This is not a portrait of a welfare-scheme beneficiary."
+    },
+    {
+      "file": "election-freebies-woman-mall.jpg",
+      "url": "https://images.pexels.com/photos/36712932/pexels-photo-36712932.jpeg?cs=srgb&dl=pexels-silverkblack-36712932.jpg&fm=jpg",
+      "source": "https://www.pexels.com/photo/smiling-woman-shopping-at-modern-mall-36712932/",
+      "credit": "Vitaly Gariev / Pexels",
+      "license": "Pexels License",
+      "alt": "Woman carrying shopping bags in a modern shopping mall",
+      "caption": "An illustrative photograph of a consumer in a modern mall; it does not depict a scheme beneficiary."
+    },
+    {
+      "file": "election-freebies-yamuna-pollution.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/A_view_of_the_polluted_Yamuna_at_the_Okhla_Bird_sanctuary.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_view_of_the_polluted_Yamuna_at_the_Okhla_Bird_sanctuary.jpg",
+      "credit": "Aafi / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "alt": "Garbage and pollution visible in the Yamuna River near Okhla Bird Sanctuary",
+      "caption": "Pollution on the Yamuna near Okhla Bird Sanctuary, photographed in November 2025. Photo: Aafi, CC BY-SA 4.0."
+    },
+    {
+      "file": "election-freebies-bengaluru-potholes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Potholes_in_Bengaluru_road.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Potholes_in_Bengaluru_road.jpg",
+      "credit": "Mallikarjunasj / Wikimedia Commons",
+      "license": "CC0 1.0",
+      "alt": "Large potholes and damaged asphalt on a Bengaluru road",
+      "caption": "Potholes on a Bengaluru road. Photo: Mallikarjunasj, released under CC0 1.0."
+    },
+    {
+      "file": "election-freebies-railway-platform.jpg",
+      "url": "https://images.pexels.com/photos/31804745/pexels-photo-31804745.jpeg?cs=srgb&dl=pexels-ethan-sarkar-2060961318-31804745.jpg&fm=jpg",
+      "source": "https://www.pexels.com/photo/bustling-train-station-platform-scene-31804745/",
+      "credit": "Ethan Sarkar / Pexels",
+      "license": "Pexels License",
+      "alt": "Passengers waiting beside a train on a busy Indian railway platform",
+      "caption": "A busy railway platform in India. Photo: Ethan Sarkar / Pexels."
+    },
+    {
+      "file": "election-freebies-indian-textile-factory.jpg",
+      "url": "https://images.pexels.com/photos/31091545/pexels-photo-31091545.jpeg?cs=srgb&dl=pexels-equalstock-31091545.jpg&fm=jpg",
+      "source": "https://www.pexels.com/photo/indian-textile-factory-workers-in-production-line-31091545/",
+      "credit": "EqualStock IN / Pexels",
+      "license": "Pexels License",
+      "alt": "Women working along a textile factory production line in India",
+      "caption": "Women working on a textile production line in India. Photo: EqualStock IN / Pexels."
+    }
+  ]
+}
