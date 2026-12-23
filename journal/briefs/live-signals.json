@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-23T05:27:04.549140+00:00",
+  "updated": "2026-12-23T13:24:28.924200+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
+    {
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T13:01:38+00:00",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
+      "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T13:00:00+00:00",
+      "summary": "The Society of Voice Arts and Sciences will honor Ming-Na Wen with the 2027 Voice Arts Legacy Award in recognition of her career and work. Wen has been a trailblazer for Asian American representation in Hollywood during her career, which spans film, television, animation and iconic characters and franchises. The original speaking voice of Disney’s […]"
+    },
+    {
+      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "TECH & AI",
+      "published": "2026-12-23T12:36:17+00:00",
+      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents."
+    },
+    {
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T12:30:29+00:00",
+      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director."
+    },
+    {
+      "title": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T11:31:14+00:00",
+      "summary": "“Gogglebox,” the hit British Channel 4 show that films households as they watch television, is getting an Indian version, with production due to begin soon, Deepak Dhar, founder and group CEO of Banijay Asia and Endemol Shine India, tells Variety. The format joined the group’s catalog through Banijay Entertainment’s merger with All3Media, completed in July, "
+    },
+    {
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T11:09:01+00:00",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T10:59:03+00:00",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T10:54:54+00:00",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
+    },
+    {
+      "title": "The amphibians hiding under our feet",
+      "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
+      "source": "Mongabay India",
+      "category": "EARTH & DISCOVERY",
+      "published": "2026-12-23T10:49:58+00:00",
+      "summary": "Species File: Exploring India’s biodiversity, one species at a time. A new caecilian species has been discovered in Maharashtra. It’s named Gegeneophis chandgadi, after the local Chandgadi dialect of Marathi. The species was found beneath wood piles and damp leaf litter in Buzawade, a village located in the Chandgad region of the northern Western Ghats. […]"
+    },
+    {
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-23T10:39:00+00:00",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+    },
+    {
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T10:38:28+00:00",
+      "summary": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia."
+    },
     {
       "title": "80% of the world’s insects are tropical, yet rarely studied",
       "url": "https://india.mongabay.com/2026/12/80-of-the-worlds-insects-are-tropical-yet-rarely-studied/",
@@ -9,6 +97,102 @@
       "category": "EARTH & DISCOVERY",
       "published": "2026-12-23T10:34:56+00:00",
       "summary": "Shawan Chowdhury’s favourite insect is the orange oakleaf butterfly, or Kallima inachus, which he said “looks remarkably like a dried leaf when its wings are closed.” It’s an evolutionary marvel and also one of millions of insects that make the tropics their home — the majority of which are poorly known, or utterly unknown, to […]"
+    },
+    {
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T10:18:51+00:00",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
+    },
+    {
+      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
+      "url": "https://variety.com/2026/film/news/gondhal-review-1236976010/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T10:08:42+00:00",
+      "summary": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The filmmaker wields movement like a ritual, as political and spiritual dimensions emerge from beneath unsuspecting surfaces, turning this year’s "
+    },
+    {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-23T09:57:01+00:00",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
+    },
+    {
+      "title": "Tributes paid after death of Robert Bell, founding member of The Blue Nile",
+      "url": "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T08:56:31+00:00",
+      "summary": "The musician and songwriter co-founded the Glasgow band whose Tinseltown in the Rain is associated with the city."
+    },
+    {
+      "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T08:16:59+00:00",
+      "summary": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the first contestant the streamer has officially named for the new season. Contestants on the show are known […]"
+    },
+    {
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T08:04:26+00:00",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
+    },
+    {
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T08:03:46+00:00",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
+    },
+    {
+      "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T06:34:32+00:00",
+      "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of Eastwood’s infamous speech at the 2012 Republican convention, where he spoke to an empty chair representing […]"
+    },
+    {
+      "title": "Clint Eastwood Was the Last of the Hollywood Demigods",
+      "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T05:53:27+00:00",
+      "summary": "He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did more than anyone else to sustain the Old Hollywood dream. What was that dream? It […]"
+    },
+    {
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T05:21:15+00:00",
+      "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
+    },
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-23T05:05:00+00:00",
+      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]"
+    },
+    {
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T04:06:40+00:00",
+      "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season."
     },
     {
       "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
@@ -35,12 +219,20 @@
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
     },
     {
-      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
       "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
       "source": "Variety",
       "category": "ENTERTAINMENT",
       "published": "2026-12-23T02:56:45+00:00",
       "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I knew Clint Eastwood.” “I was a teenager in Austria, lifting weights and dreaming, and there he was on the […]"
+    },
+    {
+      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T02:27:39+00:00",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
     },
     {
       "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
@@ -51,60 +243,20 @@
       "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the […]"
     },
     {
-      "title": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
-      "url": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T02:01:09+00:00",
-      "summary": "Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video’s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2. The limited-time promotion offers savings of up to 82% on some of the platform’s most popular add-on subscriptions, including AMC+, MGM+, Starz, […]"
-    },
-    {
-      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T02:00:00+00:00",
-      "summary": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about his struggles with alcohol that led to cheating allegations and his DUI arrest in 2024, speaking about his experiences in the fourth episode of Apple TV’s “Timberlake.” In the […]"
-    },
-    {
-      "title": "Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze",
-      "url": "https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T01:53:54+00:00",
-      "summary": "Home saunas, once relegated to the Hollywood elite, have become increasingly more mainstream alongside the popularity of the overarching wellness industry. And for those that can afford it, and have enough space, an at-home sauna is the easiest way to enjoy the spa without leaving the house — and incorporate heat sessions into their daily routines. Saunas ha"
-    },
-    {
-      "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T01:44:15+00:00",
-      "summary": "Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the Oscar-winning “Unforgiven” and “Million Dollar Baby,” died Tuesday in Carmel, Calif. He was 96. Eastwood was in a category of his own as […]"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
-      "published": "2026-12-23T01:08:35+00:00",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      "published": "2026-12-23T01:18:57+00:00",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
     },
     {
-      "title": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
-      "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T01:00:00+00:00",
-      "summary": "All those cigarettes in “Mad Men” may not have been real, but Don Draper’s fictional nicotine addiction still took a toll on Jon Hamm’s body. “By 2013, I had shredded my voice from all the smoking, that I had vocal cord surgery,” Hamm told Brian Williams on his Netflix podcast “We’re Back!” Hamm said the […]"
-    },
-    {
-      "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-      "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T00:05:25+00:00",
-      "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday” and “Dune: Part Three” delivering the largest collective weekend in history with $465 million. Those blockbusters with twin release dates […]"
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T00:23:56+00:00",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say."
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -115,6 +267,14 @@
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?"
     },
     {
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-22T22:37:13+00:00",
+      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career."
+    },
+    {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
       "source": "NASA",
@@ -123,28 +283,12 @@
       "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]"
     },
     {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T22:17:03+00:00",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
-    },
-    {
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
       "source": "NASA",
       "category": "SCIENCE & SPACE",
       "published": "2026-12-22T21:57:06+00:00",
       "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T21:32:03+00:00",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
     },
     {
       "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
@@ -163,22 +307,6 @@
       "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T20:04:03+00:00",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    },
-    {
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T17:58:06+00:00",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    },
-    {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
       "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -193,134 +321,6 @@
       "category": "ENTERTAINMENT",
       "published": "2026-12-22T17:18:30+00:00",
       "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April."
-    },
-    {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T17:11:51+00:00",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
-    },
-    {
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T16:41:08+00:00",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-22T15:57:10+00:00",
-      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]"
-    },
-    {
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T15:02:11+00:00",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
-    },
-    {
-      "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-22T14:47:42+00:00",
-      "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning."
-    },
-    {
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T14:38:28+00:00",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T12:57:35+00:00",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
-    },
-    {
-      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-22T12:51:13+00:00",
-      "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format."
-    },
-    {
-      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-22T12:42:37+00:00",
-      "summary": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series."
-    },
-    {
-      "title": "The year climate impacts outpaced climate talks",
-      "url": "https://india.mongabay.com/2026/12/the-year-climate-impacts-outpaced-climate-talks/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-22T12:36:14+00:00",
-      "summary": "On November 19, the planet began a spell it had never seen before. Global temperatures rose more than 2°C above pre-industrial levels and stayed there for 12 days in a row. Under the Paris Agreement, countries have pledged to keep global warming well below this threshold. That same day, climate negotiators who were gathered at […]"
-    },
-    {
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T11:56:42+00:00",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
-    },
-    {
-      "title": "Banksy artwork covered by wooden box next to a portable toilet",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-22T11:39:14+00:00",
-      "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport."
-    },
-    {
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T10:32:49+00:00",
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-    },
-    {
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T10:12:07+00:00",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
-    },
-    {
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-22T07:28:17+00:00",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-22T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]"
     }
   ],
   "source_errors": []
