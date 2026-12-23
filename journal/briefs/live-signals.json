@@ -1,46 +1,214 @@
 {
-  "updated": "2026-12-23T13:24:28.924200+00:00",
+  "updated": "2026-12-23T22:42:12.734711+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T22:16:20+00:00",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+    },
+    {
+      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T22:15:00+00:00",
+      "summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]"
+    },
+    {
+      "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
+      "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T22:13:57+00:00",
+      "summary": "“Timberlake” seems destined to go down as a cautionary tale for its namesake’s fellow pop stars. Watching interview clips circulate on social media for all the wrong reasons — Justin implying he loves himself more than his wife and children; Justin acting less than repentant over past scandals involving Britney Spears and Janet Jackson; Justin […]"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T21:49:18+00:00",
+      "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Marvel fans rushed to theaters this past weekend to see “Avengers: Doomsday,” which broke the record for biggest domestic opening weekend ever with $365 million. Despite the eye-popping box office, the latest MCU movie has been hit with negative reviews by "
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "TECH & AI",
+      "published": "2026-12-23T21:48:33+00:00",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
+      "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T21:21:27+00:00",
+      "summary": "Robert Carradine’s family has settled their wrongful death lawsuit against the Regents of the University of California, according to People. The outlet reports, citing court documents filed in Los Angeles County Superior Court on Tuesday, that the lawyers for both parties have agreed to settle the case, which was filed in August. The settlement is […]"
+    },
+    {
+      "title": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+      "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T21:04:30+00:00",
+      "summary": "Jonathan Majors told TMZ in a video interview that he plans to see and support “Avengers: Doomsday,” a movie that only exists because Majors was dropped by Marvel as Kang the Conquerer. The actor told the outlet: “I would like to see how they put it all together.” Majors debuted as Kang the Conquerer in […]"
+    },
+    {
+      "title": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
+      "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T20:43:40+00:00",
+      "summary": "As the music world catalogs the breakout stars of 2026, one who must be counted among these — at least in the U.S.; she’d already broken out closer to home — is the Irish pop star CMAT. She particularly made a big impression on the festival circuit, from filling a big Coachella tent with euphoria […]"
+    },
+    {
+      "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
+      "url": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T20:19:45+00:00",
+      "summary": "Like everyone around the world, I felt a profound sadness. Clint had always been there, for all of us. And he will continue to be there through his films. A lot of people will be revisiting his films tonight. I’ve always revisited them, every year. Clint bridged the gap between the Hollywood studio system and […]"
+    },
+    {
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T20:17:22+00:00",
+      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats."
+    },
+    {
+      "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+      "url": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T20:00:08+00:00",
+      "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llorona” for May 2027 after previously […]"
+    },
+    {
+      "title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T19:55:00+00:00",
+      "summary": "Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightmare coach in Rose Byrne – […]"
+    },
+    {
+      "title": "‘Werwulf’: Aaron Taylor-Johnson Spent Six Months Learning to Contort and Move His Body in a ‘Feral’ Way",
+      "url": "https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T19:54:31+00:00",
+      "summary": "Aaron Taylor-Johnson spent six months learning to contort and move his body in a feral way for Robert Eggers’ “Werwulf,” which might be the director’s bleakest horror movie yet. The film marks Eggers’ fifth directorial effort after “The Witch,” “The Lighthouse,” “The Northman” and “Nosferatu.” Set in the 13th century, the story follows a hunter […]"
+    },
+    {
+      "title": "Translator used local dialects in Welsh-dubbed Star Wars",
+      "url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T19:01:26+00:00",
+      "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans."
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
-      "published": "2026-12-23T13:01:38+00:00",
+      "published": "2026-12-23T18:43:15+00:00",
       "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
     },
     {
-      "title": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
-      "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/",
-      "source": "Variety",
+      "title": "Five of Clint Eastwood's essential films and how to watch them",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
       "category": "ENTERTAINMENT",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "The Society of Voice Arts and Sciences will honor Ming-Na Wen with the 2027 Voice Arts Legacy Award in recognition of her career and work. Wen has been a trailblazer for Asian American representation in Hollywood during her career, which spans film, television, animation and iconic characters and franchises. The original speaking voice of Disney’s […]"
+      "published": "2026-12-23T17:53:00+00:00",
+      "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director."
     },
     {
-      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "TECH & AI",
-      "published": "2026-12-23T12:36:17+00:00",
-      "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents."
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-23T17:00:09+00:00",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
     },
     {
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T16:56:28+00:00",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+    },
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T16:54:36+00:00",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+    },
+    {
+      "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
+      "url": "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-23T16:36:54+00:00",
+      "summary": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album."
+    },
+    {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-23T16:02:41+00:00",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
       "category": "ENTERTAINMENT",
-      "published": "2026-12-23T12:30:29+00:00",
-      "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director."
+      "published": "2026-12-23T16:02:19+00:00",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
     },
     {
-      "title": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T11:31:14+00:00",
-      "summary": "“Gogglebox,” the hit British Channel 4 show that films households as they watch television, is getting an Indian version, with production due to begin soon, Deepak Dhar, founder and group CEO of Banijay Asia and Endemol Shine India, tells Variety. The format joined the group’s catalog through Banijay Entertainment’s merger with All3Media, completed in July, "
+      "title": "Christmas in Low Earth Orbit",
+      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-23T15:53:02+00:00",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]"
+    },
+    {
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-23T15:26:37+00:00",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+    },
+    {
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-23T15:14:00+00:00",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-23T12:36:17+00:00",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -49,14 +217,6 @@
       "category": "WORLD",
       "published": "2026-12-23T11:09:01+00:00",
       "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-23T10:59:03+00:00",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -75,14 +235,6 @@
       "summary": "Species File: Exploring India’s biodiversity, one species at a time. A new caecilian species has been discovered in Maharashtra. It’s named Gegeneophis chandgadi, after the local Chandgadi dialect of Marathi. The species was found beneath wood piles and damp leaf litter in Buzawade, a village located in the Chandgad region of the northern Western Ghats. […]"
     },
     {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-23T10:39:00+00:00",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
-    },
-    {
       "title": "Travis Scott teases GTA 6 music video with Lucia actress",
       "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
@@ -99,22 +251,6 @@
       "summary": "Shawan Chowdhury’s favourite insect is the orange oakleaf butterfly, or Kallima inachus, which he said “looks remarkably like a dried leaf when its wings are closed.” It’s an evolutionary marvel and also one of millions of insects that make the tropics their home — the majority of which are poorly known, or utterly unknown, to […]"
     },
     {
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-23T10:18:51+00:00",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
-    },
-    {
-      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
-      "url": "https://variety.com/2026/film/news/gondhal-review-1236976010/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T10:08:42+00:00",
-      "summary": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The filmmaker wields movement like a ritual, as political and spiritual dimensions emerge from beneath unsuspecting surfaces, turning this year’s "
-    },
-    {
       "title": "Why new US chip controls will be all but impossible to enforce",
       "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -123,52 +259,12 @@
       "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
     },
     {
-      "title": "Tributes paid after death of Robert Bell, founding member of The Blue Nile",
-      "url": "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T08:56:31+00:00",
-      "summary": "The musician and songwriter co-founded the Glasgow band whose Tinseltown in the Rain is associated with the city."
-    },
-    {
-      "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T08:16:59+00:00",
-      "summary": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the first contestant the streamer has officially named for the new season. Contestants on the show are known […]"
-    },
-    {
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-23T08:04:26+00:00",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
-    },
-    {
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
       "published": "2026-12-23T08:03:46+00:00",
       "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
-      "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
-      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T06:34:32+00:00",
-      "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of Eastwood’s infamous speech at the 2012 Republican convention, where he spoke to an empty chair representing […]"
-    },
-    {
-      "title": "Clint Eastwood Was the Last of the Hollywood Demigods",
-      "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T05:53:27+00:00",
-      "summary": "He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did more than anyone else to sustain the Old Hollywood dream. What was that dream? It […]"
     },
     {
       "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
@@ -184,7 +280,7 @@
       "source": "NASA",
       "category": "SCIENCE & SPACE",
       "published": "2026-12-23T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]"
+      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7"
     },
     {
       "title": "Lily Collins hints Emily in Paris could return after final series",
@@ -195,22 +291,6 @@
       "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season."
     },
     {
-      "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
-      "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T03:57:59+00:00",
-      "summary": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights” soundtrack, with each party laying claim to the song “Chains of Love.” The dispute originated in April 2026 when Ferreira commented on an X post that included a screenshot of a text conversation with an “industry […]"
-    },
-    {
-      "title": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
-      "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T03:45:00+00:00",
-      "summary": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network” and “Inside Llewyn Davis” and was impressed by his acting skills, but that’s about as far as it went. “I was not a fan of his music, not a fan of *NSYNC, never […]"
-    },
-    {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -219,44 +299,12 @@
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
     },
     {
-      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T02:56:45+00:00",
-      "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I knew Clint Eastwood.” “I was a teenager in Austria, lifting weights and dreaming, and there he was on the […]"
-    },
-    {
-      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
       "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
       "category": "ENTERTAINMENT",
       "published": "2026-12-23T02:27:39+00:00",
       "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
-    },
-    {
-      "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
-      "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T02:16:42+00:00",
-      "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry Callahan, Eastwood was one of the most enduring titans of cinema, having revolutionized the […]"
-    },
-    {
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-23T01:18:57+00:00",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
-    },
-    {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-23T00:23:56+00:00",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say."
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -273,54 +321,6 @@
       "category": "ENTERTAINMENT",
       "published": "2026-12-22T22:37:13+00:00",
       "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career."
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-22T22:28:49+00:00",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]"
-    },
-    {
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-22T21:57:06+00:00",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]"
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-22T20:29:55+00:00",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]"
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-22T20:13:34+00:00",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "TECH & AI",
-      "published": "2026-12-22T17:21:29+00:00",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"."
-    },
-    {
-      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-      "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-22T17:18:30+00:00",
-      "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April."
     }
   ],
   "source_errors": []
