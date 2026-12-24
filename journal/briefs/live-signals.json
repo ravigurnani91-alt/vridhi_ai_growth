@@ -1,22 +1,182 @@
 {
-  "updated": "2026-12-24T13:31:16.578030+00:00",
+  "updated": "2026-12-24T22:36:56.782019+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T21:31:04+00:00",
+      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year."
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-24T21:22:33+00:00",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-24T20:56:02+00:00",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+    },
+    {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-24T20:54:43+00:00",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+    },
+    {
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T20:15:00+00:00",
+      "summary": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 110 territories worldwide, has transitioned into a “Potter’-themed takeover experience. It includes a themed animation along with audio showing Hogwarts lette"
+    },
+    {
+      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T19:30:00+00:00",
+      "summary": "Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.” Iglesias riffs on Californians moving to Texas, fanboying over Eddie Murphy and headlining Los Angeles’ SoFi Stadium with Jo […]"
+    },
+    {
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-24T19:16:27+00:00",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+    },
+    {
+      "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+      "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get a special airing on NBC next month, while the upcoming Season 5 premiere of Peacock’s “The Traitors” will also get […]"
+    },
+    {
+      "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+      "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features. Co-written with his frequent collaborator Sjón, the film stars Aaron Ta"
+    },
+    {
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
-      "published": "2026-12-24T13:27:00+00:00",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+      "published": "2026-12-24T17:14:35+00:00",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
     },
     {
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
-      "published": "2026-12-24T13:07:54+00:00",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock."
+      "published": "2026-12-24T16:58:08+00:00",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-24T16:40:54+00:00",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+    },
+    {
+      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+      "url": "https://variety.com/2026/film/news/king-review-1236984165/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T16:33:50+00:00",
+      "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]"
+    },
+    {
+      "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+      "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T16:19:54+00:00",
+      "summary": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of California Western Division, preemptively seeking a declaratory ruling that Charter has “no obligation or liability” under the Lakers’ local TV contract, worth about […]"
+    },
+    {
+      "title": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
+      "url": "https://variety.com/2026/tv/global/mogs-bad-thing-robin-shaw-hand-drawn-painted-1236982753/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T16:15:00+00:00",
+      "summary": "While “Harry Potter” may be getting the lion’s share of attention on Christmas Day, there is another adaptation of a beloved children’s book that is also launching on the same day. “Mog’s Bad Thing,” based on by the Judith Kerr picture book of the same name, has been painstakingly animated under the watchful eye of […]"
+    },
+    {
+      "title": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-jake-paul-vs-cedric-doumbe-ppv-boxing-dazn-online-1236978847/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T16:00:00+00:00",
+      "summary": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe (1-0-0) takes place at Coca-Cola Arena in Dubai, United Arab Emirates, with a start time of 2 p.m. ET/11 a.m. PT. Ringwalk for […]"
+    },
+    {
+      "title": "Hollywood stunt co-ordinator on his dream job",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Entertainment & Arts",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-24T15:42:59+00:00",
+      "summary": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\""
+    },
+    {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-24T15:31:12+00:00",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-24T15:28:06+00:00",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-24T14:25:11+00:00",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-24T14:22:48+00:00",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+    },
+    {
+      "title": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-24T13:34:28+00:00",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production."
     },
     {
       "title": "Russell Brand’s Production Company Threatened With Closure",
@@ -35,22 +195,6 @@
       "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
     },
     {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-24T12:32:00+00:00",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
-    },
-    {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-24T11:59:46+00:00",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
-    },
-    {
       "title": "'I feel like an alien' says Zoella as she returns to YouTube",
       "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
@@ -65,14 +209,6 @@
       "category": "WORLD",
       "published": "2026-12-24T11:29:05+00:00",
       "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
-    },
-    {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-24T11:15:33+00:00",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
     },
     {
       "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
@@ -131,44 +267,12 @@
       "summary": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC."
     },
     {
-      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-24T05:18:54+00:00",
-      "summary": "Netflix’s “Emily in Paris” might be coming to a close with the looming premiere of its sixth and final season, but according to star Ashley Park, that might not mean audiences are saying goodbye to the characters forever. “I don’t want to give anything away, but it doesn’t feel like the end,” Park, who plays […]"
-    },
-    {
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
       "source": "NASA",
       "category": "SCIENCE & SPACE",
       "published": "2026-12-24T05:05:00+00:00",
       "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-24T04:50:47+00:00",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-    },
-    {
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-24T04:06:39+00:00",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
-    },
-    {
-      "title": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
-      "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-24T03:51:12+00:00",
-      "summary": "Before Taylor Sheridan created the megahit TV series “Yellowstone,” the writer-producer worked as an acting coach in Los Angeles. One of his clients was then-17-year-old Jennifer Lawrence, though he didn’t accept any cash from her mother for the lesson because the “Hunger Games” actress was already “perfect” and, in his opinion, on track to earn […]"
     },
     {
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -179,30 +283,6 @@
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
     },
     {
-      "title": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
-      "url": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-24T02:15:00+00:00",
-      "summary": "Ever wonder what Hillary Clinton’s favorite Christmas movie is? “Home Alone” is the answer, thanks, in part, to her own experience of forgetting a child. During a recent episode of “On With Kara Swisher,” Clinton discussed her fondness for Chris Columbus’ holiday classic. “I like ‘Home Alone.’ It is, to me, such a classic Christmas […]"
-    },
-    {
-      "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-      "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-24T00:55:00+00:00",
-      "summary": "Good news for “Heated Rivalry” fans — “A Kingfisher Christmas,” the show’s spinoff holiday special centered on Scott Hunter and Kip Grady, has officially wrapped production. François Arnaud, who plays Hunter, the fictional hockey player and captain of the New York Admirals, shared a selfie to social media late Tuesday night with the caption “It’s […]"
-    },
-    {
-      "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T23:00:00+00:00",
-      "summary": "“Frisco King,” Taylor Sheridan’s new drama series starring Samuel L. Jackson, reached 4.8 million viewers across the globe in its first three days of streaming on Paramount+. Measured by Skydance, that total makes the “Tulsa King” spinoff the No. 4 most-watched original series of all time on Paramount+. Skydance didn’t provide a total number of […]"
-    },
-    {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
       "source": "NASA",
@@ -211,44 +291,12 @@
       "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]"
     },
     {
-      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
-      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T22:15:00+00:00",
-      "summary": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]"
-    },
-    {
-      "title": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
-      "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T22:13:57+00:00",
-      "summary": "“Timberlake” seems destined to go down as a cautionary tale for its namesake’s fellow pop stars. Watching interview clips circulate on social media for all the wrong reasons — Justin demanding to know the filmmaker’s intentions up front; Justin acting less than repentant over past scandals involving Britney Spears and Janet Jackson; Justin exhibiting a […]"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T21:49:18+00:00",
-      "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. Marvel fans rushed to theaters this past weekend to see “Avengers: Doomsday,” which broke the record for biggest domestic opening weekend ever with $365 million. Despite the eye-popping box office, the latest MCU movie has been hit with negative reviews by "
-    },
-    {
       "title": "BBC appeals to UN against Iran after being called 'military target'",
       "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
       "category": "ENTERTAINMENT",
       "published": "2026-12-23T20:17:22+00:00",
       "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats."
-    },
-    {
-      "title": "Five of Clint Eastwood's essential films and how to watch them",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T17:53:00+00:00",
-      "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director."
     },
     {
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -273,54 +321,6 @@
       "category": "SCIENCE & SPACE",
       "published": "2026-12-23T16:02:41+00:00",
       "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]"
-    },
-    {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Entertainment & Arts",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-23T16:02:19+00:00",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-    },
-    {
-      "title": "Christmas in Low Earth Orbit",
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-23T15:53:02+00:00",
-      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]"
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-23T15:14:00+00:00",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-23T12:36:17+00:00",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
-    },
-    {
-      "title": "The amphibians hiding under our feet",
-      "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-23T10:49:58+00:00",
-      "summary": "Species File: Exploring India’s biodiversity, one species at a time. A new caecilian species has been discovered in Maharashtra. It’s named Gegeneophis chandgadi, after the local Chandgadi dialect of Marathi. The species was found beneath wood piles and damp leaf litter in Buzawade, a village located in the Chandgad region of the northern Western Ghats. […]"
-    },
-    {
-      "title": "80% of the world’s insects are tropical, yet rarely studied",
-      "url": "https://india.mongabay.com/2026/12/80-of-the-worlds-insects-are-tropical-yet-rarely-studied/",
-      "source": "Mongabay India",
-      "category": "EARTH & DISCOVERY",
-      "published": "2026-12-23T10:34:56+00:00",
-      "summary": "Shawan Chowdhury’s favourite insect is the orange oakleaf butterfly, or Kallima inachus, which he said “looks remarkably like a dried leaf when its wings are closed.” It’s an evolutionary marvel and also one of millions of insects that make the tropics their home — the majority of which are poorly known, or utterly unknown, to […]"
     }
   ],
   "source_errors": []
