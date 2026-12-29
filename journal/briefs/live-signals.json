@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-29T14:45:33.502655+00:00",
+  "updated": "2026-12-29T23:16:24.981386+00:00",
   "editorial_note": "Publisher headlines and short excerpts. Open the source link for the full report.",
   "items": [
+    {
+      "title": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+      "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T22:27:32+00:00",
+      "summary": "For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the oft-feuding, occasionally litigating guitarist and keyboardist of Journey. But the truce that has long existed on-stage, with the […]"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-29T22:06:58+00:00",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-29T21:34:32+00:00",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+    },
+    {
+      "title": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
+      "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T21:32:34+00:00",
+      "summary": "Joyce Carol Oates may be lauded for her literary work, but she’s made an enemy for her film criticism. The author, who sometimes weighs in with movie opinions on X, wrote about “The Invite” on Dec. 28. Although Olivia Wilde’s film, which stars her, Seth Rogen, Penélope Cruz and Edward Norton as two couples who […]"
+    },
+    {
+      "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
+      "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T21:14:20+00:00",
+      "summary": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a federal judge ruled Tuesday. In August, TMTG launched a service, priced at $100,000 per month, to provide “immediate, verified access” to […]"
+    },
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-29T21:05:59+00:00",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipat"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-29T20:40:58+00:00",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+    },
+    {
+      "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T20:15:10+00:00",
+      "summary": "The sixth and final season of “Emily in Paris” made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7 million views. Netflix defines a view as total hours viewed divided by […]"
+    },
+    {
+      "title": "SiriusXM’s Annual ‘Toast to the Hosts’ Brunch, in Partnership With Variety, to Celebrate Podcasting’s Biggest Names During Golden Globes Weekend",
+      "url": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T19:46:52+00:00",
+      "summary": "In partnership with Variety, SiriusXM will host its second annual Toast to the Hosts brunch celebrating some of the biggest names in podcasting on Jan. 9 in Los Angeles. The intimate, invite-only gathering will kick off Golden Globes weekend. The event will recognize the talent and creativity driving the podcast medium forward. For the second […]"
+    },
     {
       "title": "Food, faith and waste lead to Darjeeling’s monkey troubles",
       "url": "https://india.mongabay.com/2026/12/food-faith-and-waste-lead-to-darjeelings-monkey-troubles/",
@@ -19,6 +91,70 @@
       "summary": "Monkeys are becoming a growing concern in Darjeeling. Rhesus macaques enter homes, shops and schools, disrupting daily life and putting residents and tourists at risk. They raid houses, snatch food from shops and sometimes attack people, leaving residents struggling to protect their homes and livelihoods. People often leave food and waste in places where mon"
     },
     {
+      "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+      "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T19:02:16+00:00",
+      "summary": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]"
+    },
+    {
+      "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T18:20:46+00:00",
+      "summary": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]"
+    },
+    {
+      "title": "Writers Lab Seeks to Rethink Jewish Representation on Screen",
+      "url": "https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T18:05:00+00:00",
+      "summary": "In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen while pushing back on antisemitic tropes and cartoonish depictions. This year, the organization launched the Jewish Roots Screenwriters Collec"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "WORLD",
+      "published": "2026-12-29T17:54:00+00:00",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+    },
+    {
+      "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
+      "url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T17:46:34+00:00",
+      "summary": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of […]"
+    },
+    {
+      "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/",
+      "source": "Variety",
+      "category": "ENTERTAINMENT",
+      "published": "2026-12-29T17:30:00+00:00",
+      "summary": "The Necessary Foundation has opened applications for its inaugural round of grants to support first-time queer filmmakers, Variety can reveal exclusively. Through the Necessary Foundation, the Reyes Doyle Storytellers Grant (via Equites Productions) and the Dweck Productions Grant will each provide $20,000 to an up-and-coming LGBTQ+ filmmaker to help produce"
+    },
+    {
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "BUSINESS",
+      "published": "2026-12-29T16:18:28+00:00",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "source": "NASA",
+      "category": "SCIENCE & SPACE",
+      "published": "2026-12-29T15:23:02+00:00",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]"
+    },
+    {
       "title": "One dead and five injured after California Sikh temple shooting",
       "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -27,44 +163,12 @@
       "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
     },
     {
-      "title": "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
-      "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T14:16:32+00:00",
-      "summary": "“Spider-Man: Brand New Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 million in the U.S. and Canada (surpassing “Star Wars: The Force Awakens” as the top domestic earner in […]"
-    },
-    {
       "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
       "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "WORLD",
       "published": "2026-12-29T13:52:30+00:00",
       "summary": "One survivor was recovered after the plane came down on Monday, authorities say."
-    },
-    {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-29T13:21:02+00:00",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner."
-    },
-    {
-      "title": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
-      "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T13:03:28+00:00",
-      "summary": "“Mother of Sugar,” Marta Font’s “Off-Season,” Cordelia Alegre’s “La Unión” and Lluís Segura’s “Electronica” have scored the biggest prizes at this year’s RECLab Primer Test, one of Spain’s most prominent sneak-peak platforms for festival-bound films in post. A high-concept arthouse feature delivering an affecting story on María, 35, a woman with a 65% intell"
-    },
-    {
-      "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T12:39:58+00:00",
-      "summary": "Michael Sirow (“The Wrath of Becky,” “Best Pancakes in the County”) and Tennyson Crowe (“The Get Out,” “The Last Druid”) have joined upcoming sci-fi action thriller “Bluefly.” The pair join a cast being led by Oscar winner (and Tennyson Crowe’s father) Russell Crowe (“Nuremberg,” “Highlander”) and Priyanka Chopra Jonas (“The White Tiger,” “The Bluff”), along"
     },
     {
       "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
@@ -91,36 +195,12 @@
       "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
     },
     {
-      "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T11:11:49+00:00",
-      "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The sci-fi short — set in Gaza in 2048 — reunites the pair following their appearance together in Annemarie Jacir’s 2025 feature “Palestine 36.” George Kreitem, who recently performed in “Majaneen – A Pal"
-    },
-    {
       "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
       "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
       "category": "ENTERTAINMENT",
       "published": "2026-12-29T11:00:35+00:00",
       "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards."
-    },
-    {
-      "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
-      "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T10:20:20+00:00",
-      "summary": "At Macaulay Culkin’s Walk of Fame ceremony in December 2023, Catherine O’Hara delivered an emotional speech praising her “Home Alone” co-star. “Thank you for including me, your fake mom, who left you home alone not once, but twice,” she said, adding: “I am so proud of you.” Three years on and Culkin has revealed he […]"
-    },
-    {
-      "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
-      "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T10:00:00+00:00",
-      "summary": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted “The Princess Bride” to make the point that the bill can be revived. “I am disappointed that we were not able […]"
     },
     {
       "title": "Snow leopard conservation in Sikkim thrives on science and local governance",
@@ -147,14 +227,6 @@
       "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments."
     },
     {
-      "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
-      "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T07:58:03+00:00",
-      "summary": "The boy Lucas Wong plays in “A Time” is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma. As first acting jobs go, it is a lot to take on. “I honestly hadn’t given it […]"
-    },
-    {
       "title": "Stories of Shakespeare theatre donors uncovered",
       "url": "https://www.bbc.co.uk/news/articles/cqy889lv8vgro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Entertainment & Arts",
@@ -169,14 +241,6 @@
       "category": "ENTERTAINMENT",
       "published": "2026-12-29T06:24:15+00:00",
       "summary": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'"
-    },
-    {
-      "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
-      "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T05:48:43+00:00",
-      "summary": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons. The actress took to social media on Sunday and shared a heartfelt tribute to the show, in which she starred as the titular Kitty Song Covey. Created as a spin-off series to Jenny Han’s popular book and film franchise […]"
     },
     {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
@@ -203,14 +267,6 @@
       "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role."
     },
     {
-      "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
-      "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T04:16:15+00:00",
-      "summary": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company"
-    },
-    {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
       "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Technology",
@@ -227,36 +283,12 @@
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
     },
     {
-      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
-      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
-      "source": "Variety",
-      "category": "ENTERTAINMENT",
-      "published": "2026-12-29T01:33:36+00:00",
-      "summary": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history! What a testament to @jk_rowling extr"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-29T00:02:30+00:00",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
-    },
-    {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "source": "NASA",
       "category": "SCIENCE & SPACE",
       "published": "2026-12-28T20:58:44+00:00",
       "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]"
-    },
-    {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "WORLD",
-      "published": "2026-12-28T20:03:17+00:00",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
     },
     {
       "title": "Sir Tony Robinson to join EastEnders for special appearance",
@@ -289,38 +321,6 @@
       "category": "EARTH & DISCOVERY",
       "published": "2026-12-28T14:15:37+00:00",
       "summary": "The short-toed snake eagle (Circaetus gallicus) is a specialist reptile predator, but its feeding ecology in India’s arid landscapes remains poorly understood. A new study from the Thar Desert’s Pokhran landscape examines the bird’s feeding ecology and local perceptions of its role, with implications for conserving both the raptor and its habitat. “While the"
-    },
-    {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-28T09:25:52+00:00",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year."
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "BUSINESS",
-      "published": "2026-12-28T08:29:23+00:00",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-28T05:05:00+00:00",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]"
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "source": "NASA",
-      "category": "SCIENCE & SPACE",
-      "published": "2026-12-28T05:01:00+00:00",
-      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border."
     }
   ],
   "source_errors": []
