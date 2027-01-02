@@ -1,7 +1,18 @@
 {
   "version": 3,
-  "updated": "2026-12-22",
+  "updated": "2027-01-02",
   "articles": [
+    {
+      "title": "Mere Desh Mein Mehmano Ko Bhagwan Kaha Jata Hai",
+      "description": "An opinion on reported violence against Hindus in Bangladesh, the killing of Dipu Chandra Das, and why India should demand protection and accountability.",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Sheikh_Hasina.jpg",
+      "published": "2027-01-02",
+      "modified": "2027-01-02",
+      "url": "journal/mere-desh-mehmano-bhagwan-bangladesh-hindus/",
+      "section": "Discover",
+      "topic": "Hindus in Bangladesh",
+      "imageAlt": "Mere Desh Mein Mehmano Ko Bhagwan Kaha Jata Hai"
+    },
     {
       "title": "STOP BUYING VOTES WITH OUR OWN MONEY!",
       "description": "Who really pays for election freebies in India? CAG audits, Karnataka and Maharashtra scheme costs, Bihar's self-employment model and the questions every party must answer.",
